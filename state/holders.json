@@ -5251,16 +5251,21 @@
     "basis": "buyers24h",
     "ts": "2026-11-28T13:11:00.935754+00:00",
     "value": 215
+   },
+   {
+    "basis": "buyers24h",
+    "ts": "2026-11-28T21:00:05.049690+00:00",
+    "value": 130
    }
   ],
-  "lastSeen": "2026-11-28T13:11:00.935754+00:00",
+  "lastSeen": "2026-11-28T21:00:05.049690+00:00",
   "lastSnapshot": {
-   "growthPct": 8.6,
-   "mcap": 40212.93342,
-   "ts": "2026-11-28T13:11:00.935754+00:00",
-   "volume": 71877.4074082051
+   "growthPct": -39.5,
+   "mcap": 37109.15573,
+   "ts": "2026-11-28T21:00:05.049690+00:00",
+   "volume": 36485.8931690712
   },
-  "positiveStreak": 1,
+  "positiveStreak": 0,
   "symbol": "DAILY"
  },
  "0x5f6a1ce1733fc4834a526798c0e8cf85137effff": {
@@ -10858,14 +10863,19 @@
     "basis": "buyers24h",
     "ts": "2026-11-28T13:11:00.935754+00:00",
     "value": 281
+   },
+   {
+    "basis": "buyers24h",
+    "ts": "2026-11-28T21:00:05.049690+00:00",
+    "value": 198
    }
   ],
-  "lastSeen": "2026-11-28T13:11:00.935754+00:00",
+  "lastSeen": "2026-11-28T21:00:05.049690+00:00",
   "lastSnapshot": {
-   "growthPct": -58.7,
-   "mcap": 221872.6051,
-   "ts": "2026-11-28T13:11:00.935754+00:00",
-   "volume": 284252.729335272
+   "growthPct": -29.5,
+   "mcap": 166940.4432,
+   "ts": "2026-11-28T21:00:05.049690+00:00",
+   "volume": 193772.52885576
   },
   "positiveStreak": 0,
   "symbol": "KURO"
@@ -12267,14 +12277,19 @@
     "basis": "buyers24h",
     "ts": "2026-11-28T13:11:00.935754+00:00",
     "value": 1904
+   },
+   {
+    "basis": "buyers24h",
+    "ts": "2026-11-28T21:00:05.049690+00:00",
+    "value": 1603
    }
   ],
-  "lastSeen": "2026-11-28T13:11:00.935754+00:00",
+  "lastSeen": "2026-11-28T21:00:05.049690+00:00",
   "lastSnapshot": {
-   "growthPct": -27.0,
-   "mcap": 813777.3536,
-   "ts": "2026-11-28T13:11:00.935754+00:00",
-   "volume": 1539869.67225929
+   "growthPct": -15.8,
+   "mcap": 547067.3405,
+   "ts": "2026-11-28T21:00:05.049690+00:00",
+   "volume": 1147958.71846566
   },
   "positiveStreak": 0,
   "symbol": "SpaceXCoin"
@@ -16633,14 +16648,19 @@
     "basis": "buyers24h",
     "ts": "2026-11-28T13:11:00.935754+00:00",
     "value": 520
+   },
+   {
+    "basis": "buyers24h",
+    "ts": "2026-11-28T21:00:05.049690+00:00",
+    "value": 387
    }
   ],
-  "lastSeen": "2026-11-28T13:11:00.935754+00:00",
+  "lastSeen": "2026-11-28T21:00:05.049690+00:00",
   "lastSnapshot": {
-   "growthPct": -43.7,
-   "mcap": 84197.2966371654,
-   "ts": "2026-11-28T13:11:00.935754+00:00",
-   "volume": 115008.663885266
+   "growthPct": -25.6,
+   "mcap": 129894.139063613,
+   "ts": "2026-11-28T21:00:05.049690+00:00",
+   "volume": 82636.7356995986
   },
   "positiveStreak": 0,
   "symbol": "LEVER"
@@ -17375,14 +17395,19 @@
     "basis": "buyers24h",
     "ts": "2026-11-28T13:11:00.935754+00:00",
     "value": 1436
+   },
+   {
+    "basis": "buyers24h",
+    "ts": "2026-11-28T21:00:05.049690+00:00",
+    "value": 1039
    }
   ],
-  "lastSeen": "2026-11-28T13:11:00.935754+00:00",
+  "lastSeen": "2026-11-28T21:00:05.049690+00:00",
   "lastSnapshot": {
-   "growthPct": -63.7,
-   "mcap": 190604.895923487,
-   "ts": "2026-11-28T13:11:00.935754+00:00",
-   "volume": 488317.475668467
+   "growthPct": -27.6,
+   "mcap": 216160.816452114,
+   "ts": "2026-11-28T21:00:05.049690+00:00",
+   "volume": 320531.836768081
   },
   "positiveStreak": 0,
   "symbol": "DEXDATA"
@@ -21916,6 +21941,24 @@
   },
   "positiveStreak": 0,
   "symbol": "SM"
+ },
+ "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT": {
+  "history": [
+   {
+    "basis": "buyers24h",
+    "ts": "2026-11-28T21:00:05.049690+00:00",
+    "value": 5231
+   }
+  ],
+  "lastSeen": "2026-11-28T21:00:05.049690+00:00",
+  "lastSnapshot": {
+   "growthPct": null,
+   "mcap": 257558.429377792,
+   "ts": "2026-11-28T21:00:05.049690+00:00",
+   "volume": 1825882.50114858
+  },
+  "positiveStreak": 0,
+  "symbol": "STEADY"
  },
  "B2YpP21vQBESJ2jtnuhPujEUT61KVRxZ2X5gsDcUpump": {
   "history": [
@@ -27358,34 +27401,6 @@
   },
   "positiveStreak": 0,
   "symbol": "PAYR"
- },
- "HoK7vodcoVYQepStM1dDVyX5iMp2q5narY9bammuGPpe": {
-  "history": [
-   {
-    "basis": "buyers24h",
-    "ts": "2026-09-13T05:28:15.949510+00:00",
-    "value": 4501
-   },
-   {
-    "basis": "buyers24h",
-    "ts": "2026-09-13T13:27:48.298005+00:00",
-    "value": 4600
-   },
-   {
-    "basis": "buyers24h",
-    "ts": "2026-09-13T14:28:55.126383+00:00",
-    "value": 4614
-   }
-  ],
-  "lastSeen": "2026-09-13T14:28:55.126383+00:00",
-  "lastSnapshot": {
-   "growthPct": 0.3,
-   "mcap": 760075.319662541,
-   "ts": "2026-09-13T14:28:55.126383+00:00",
-   "volume": 5501024.47085335
-  },
-  "positiveStreak": 2,
-  "symbol": "TULIP"
  },
  "HoLyRoDEQvK5zPsGpcz3BbCWhceTGhWAGnVifSoUShit": {
   "history": [
