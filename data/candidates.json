@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-28T21:00:05.049690+00:00",
- "usdToEur": 0.913,
+ "generatedAt": "2026-11-29T02:13:34.731795+00:00",
+ "usdToEur": 0.9129,
  "usdToEurLive": true,
  "venue": "FOMO app",
  "networksScanned": [
@@ -34,36 +34,36 @@
   "maxVolumePerBuyerUsd": 2000
  },
  "counts": {
-  "discovered": 625,
+  "discovered": 591,
   "passedScreen": 6,
   "shortlisted": 6,
   "returned": 2
  },
  "rejectedBy": {
-  "market cap outside band": 498,
-  "outside the 6-72h window": 59,
-  "volume implausibly high against cap": 7,
-  "liquidity too thin to exit": 54,
+  "market cap outside band": 482,
+  "outside the 6-72h window": 57,
+  "volume implausibly high against cap": 8,
+  "liquidity too thin to exit": 37,
   "volume too low against cap": 1
  },
  "candidates": [
   {
-   "address": "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT",
-   "symbol": "STEADY",
-   "name": "Steady",
-   "network": "solana",
-   "chain": "Solana",
-   "mcapUsd": 257558.429377792,
-   "liquidityUsd": 71853.782,
-   "volume24hUsd": 1825882.50114858,
-   "buys": 17399,
-   "sells": 14197,
-   "buyers24h": 5231,
-   "createdAt": "2026-11-28T00:04:40+00:00",
-   "ageHours": 20.94,
-   "poolAddress": "FA2wage4WKTwYgtPmkaxsegNYze7Anje4bYzZLHyMTkA",
-   "volumePerBuyerUsd": 349.05,
-   "volMcapRatio": 7.09,
+   "address": "0x9c2e48145d287f69995834b472f8245c5264d5fd",
+   "symbol": "MRCPT",
+   "name": "MoonReceipt",
+   "network": "robinhood",
+   "chain": "Robinhood Chain",
+   "mcapUsd": 606779.2686,
+   "liquidityUsd": 183674.8447,
+   "volume24hUsd": 2327299.97919517,
+   "buys": 2967,
+   "sells": 2643,
+   "buyers24h": 2173,
+   "createdAt": "2026-11-28T12:44:41+00:00",
+   "ageHours": 13.65,
+   "poolAddress": "0xb2493d605363a62ca4a9a77c15623ae161fd1f0a48b99a954af074ce262dc809",
+   "volumePerBuyerUsd": 1071.01,
+   "volMcapRatio": 3.84,
    "holderCount": null,
    "growthPct": null,
    "growthBasis": "buyers24h",
@@ -75,80 +75,46 @@
    "holderGrowthPct": null,
    "holderGrowthStatus": "first sighting",
    "coingecko": null,
-   "mcapEur": 235157,
-   "liquidityEur": 65604,
-   "volume24hEur": 1667073,
-   "dexscreener": "https://dexscreener.com/solana/AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT"
+   "mcapEur": 553953,
+   "liquidityEur": 167684,
+   "volume24hEur": 2124685,
+   "dexscreener": "https://dexscreener.com/robinhood/0x9c2e48145d287f69995834b472f8245c5264d5fd"
   },
   {
-   "address": "52a6B3qpwGN9daQBTu8kvbXQVgThuiGMJE1mmCEgpump",
-   "symbol": "LEVER",
-   "name": "Lever",
+   "address": "FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat",
+   "symbol": "CEO",
+   "name": "Chief Executive Cat",
    "network": "solana",
    "chain": "Solana",
-   "mcapUsd": 129894.139063613,
-   "liquidityUsd": 25726.7709,
-   "volume24hUsd": 82636.7356995986,
-   "buys": 1344,
-   "sells": 1113,
-   "buyers24h": 387,
-   "createdAt": "2026-11-26T09:19:27+00:00",
-   "ageHours": 59.7,
-   "poolAddress": "3Y48ozL3LW3Hvc3BGyaS7jjuiEfUf3i4ViMGw9jjWK93",
-   "volumePerBuyerUsd": 213.53,
-   "volMcapRatio": 0.64,
+   "mcapUsd": 302092.6106,
+   "liquidityUsd": 93949.0378,
+   "volume24hUsd": 370759.101689278,
+   "buys": 4842,
+   "sells": 3014,
+   "buyers24h": 1879,
+   "createdAt": "2026-11-28T19:32:05+00:00",
+   "ageHours": 6.71,
+   "poolAddress": "BEkAQKhTwmozKZcswjDmpq7eg1Gk4hm3nfoH6XgPHAPb",
+   "volumePerBuyerUsd": 197.32,
+   "volMcapRatio": 1.23,
    "holderCount": null,
-   "growthPct": -25.6,
+   "growthPct": null,
    "growthBasis": "buyers24h",
-   "growthStatus": "measured",
-   "growthBefore": 520,
-   "growthBeforeAt": "2026-11-28T13:11:00.935754+00:00",
-   "mcapChangePct": 54.3,
-   "volumeChangePct": -28.1,
-   "moves": [
-    "market cap +54%"
-   ],
-   "isMover": true,
+   "growthStatus": "first sighting",
+   "moves": [],
+   "isMover": false,
    "positiveStreak": 0,
    "growthConfirmed": false,
-   "holderGrowthPct": -25.6,
-   "holderGrowthStatus": "measured",
-   "coingecko": {
-    "id": "lever-2",
-    "categories": [
-     "Solana Ecosystem",
-     "Pump.fun Ecosystem"
-    ],
-    "marketCapRank": 5163,
-    "priceChange24h": -7.69562,
-    "priceChange7d": null,
-    "athChangePct": -14.87551,
-    "twitterFollowers": null,
-    "url": "https://www.coingecko.com/en/coins/lever-2"
-   },
-   "mcapEur": 118596,
-   "liquidityEur": 23489,
-   "volume24hEur": 75449,
-   "dexscreener": "https://dexscreener.com/solana/52a6B3qpwGN9daQBTu8kvbXQVgThuiGMJE1mmCEgpump"
+   "holderGrowthPct": null,
+   "holderGrowthStatus": "first sighting",
+   "coingecko": null,
+   "mcapEur": 275792,
+   "liquidityEur": 85770,
+   "volume24hEur": 338481,
+   "dexscreener": "https://dexscreener.com/solana/FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat"
   }
  ],
- "movers": [
-  {
-   "symbol": "LEVER",
-   "chain": "Solana",
-   "address": "52a6B3qpwGN9daQBTu8kvbXQVgThuiGMJE1mmCEgpump",
-   "moves": [
-    "market cap +54%"
-   ],
-   "mcapEur": 118596,
-   "volMcapRatio": 0.64,
-   "growthPct": -25.6,
-   "ageHours": 59.7,
-   "mcapChangePct": 54.3,
-   "volumeChangePct": -28.1,
-   "dexscreener": "https://dexscreener.com/solana/52a6B3qpwGN9daQBTu8kvbXQVgThuiGMJE1mmCEgpump"
-  }
- ],
+ "movers": [],
  "moveThresholds": {
   "mcapPct": 25.0,
   "volumePct": 60.0,
@@ -178,8 +144,8 @@
    "message": "resolved Robinhood Chain -> robinhood (Robinhood)"
   },
   {
-   "stage": "discover:solana:new_pools:p3",
-   "message": "HTTP 429 for https://api.geckoterminal.com/api/v2/networks/solana/new_pools"
+   "stage": "discover:monad:new_pools:p3",
+   "message": "HTTP 429 for https://api.geckoterminal.com/api/v2/networks/monad/new_pools"
   }
  ]
 }
