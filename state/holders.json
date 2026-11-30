@@ -5672,34 +5672,6 @@
   "positiveStreak": 0,
   "symbol": "GIWAS"
  },
- "0x6a77e39240da69ea788e4cf93663d2c41ea4b12b": {
-  "history": [
-   {
-    "basis": "buyers24h",
-    "ts": "2026-09-13T17:28:08.401540+00:00",
-    "value": 198
-   },
-   {
-    "basis": "buyers24h",
-    "ts": "2026-09-13T18:31:49.408110+00:00",
-    "value": 199
-   },
-   {
-    "basis": "buyers24h",
-    "ts": "2026-09-13T19:27:37.179981+00:00",
-    "value": 207
-   }
-  ],
-  "lastSeen": "2026-09-13T19:27:37.179981+00:00",
-  "lastSnapshot": {
-   "growthPct": 4.0,
-   "mcap": 454313.382075765,
-   "ts": "2026-09-13T19:27:37.179981+00:00",
-   "volume": 373281.437341051
-  },
-  "positiveStreak": 2,
-  "symbol": "SPIRAL"
- },
  "0x6adb9cd443f4653572101e2f91b35ea1ed5f6b69": {
   "history": [
    {
@@ -6111,16 +6083,21 @@
     "basis": "buyers24h",
     "ts": "2026-11-29T19:23:04.723162+00:00",
     "value": 1478
+   },
+   {
+    "basis": "buyers24h",
+    "ts": "2026-11-30T01:59:24.487531+00:00",
+    "value": 1837
    }
   ],
-  "lastSeen": "2026-11-29T19:23:04.723162+00:00",
+  "lastSeen": "2026-11-30T01:59:24.487531+00:00",
   "lastSnapshot": {
-   "growthPct": null,
-   "mcap": 99243.04305,
-   "ts": "2026-11-29T19:23:04.723162+00:00",
-   "volume": 475781.058975935
+   "growthPct": 24.3,
+   "mcap": 118801.2274,
+   "ts": "2026-11-30T01:59:24.487531+00:00",
+   "volume": 598853.274366988
   },
-  "positiveStreak": 0,
+  "positiveStreak": 1,
   "symbol": "MOODENG"
  },
  "0x7210afea4a4df412e9275a7153d091ce7612a55d": {
@@ -16287,6 +16264,24 @@
   "positiveStreak": 16,
   "symbol": "WISH"
  },
+ "4uA8HhXaoi9AAPa6QWWsSX9AaAsdmssLJQBfNYEXZKXZ": {
+  "history": [
+   {
+    "basis": "buyers24h",
+    "ts": "2026-11-30T01:59:24.487531+00:00",
+    "value": 5795
+   }
+  ],
+  "lastSeen": "2026-11-30T01:59:24.487531+00:00",
+  "lastSnapshot": {
+   "growthPct": null,
+   "mcap": 174983.4901,
+   "ts": "2026-11-30T01:59:24.487531+00:00",
+   "volume": 1501138.94373386
+  },
+  "positiveStreak": 0,
+  "symbol": "GROKTIMUS"
+ },
  "4vEX32B4LLr2hL4tzdgz724rSYXGccAGT8MRSUaNpump": {
   "history": [
    {
@@ -19669,34 +19664,6 @@
   "positiveStreak": 2,
   "symbol": "CALI"
  },
- "8krV6qsF2PwKCDhw2B6Jn8A8FfSMLawLpvA8MTePpump": {
-  "history": [
-   {
-    "basis": "buyers24h",
-    "ts": "2026-09-13T18:31:49.408110+00:00",
-    "value": 3944
-   },
-   {
-    "basis": "buyers24h",
-    "ts": "2026-09-13T19:27:37.179981+00:00",
-    "value": 3966
-   },
-   {
-    "basis": "buyers24h",
-    "ts": "2026-09-13T20:29:39.754500+00:00",
-    "value": 3983
-   }
-  ],
-  "lastSeen": "2026-09-13T20:29:39.754500+00:00",
-  "lastSnapshot": {
-   "growthPct": 0.4,
-   "mcap": 102228.0279,
-   "ts": "2026-09-13T20:29:39.754500+00:00",
-   "volume": 969844.869974492
-  },
-  "positiveStreak": 2,
-  "symbol": "Verity"
- },
  "8kuQg3WivDtL85VEdw2jEmSXjYt6EEeYBATJ4DtQpump": {
   "history": [
    {
@@ -21755,16 +21722,21 @@
     "basis": "buyers24h",
     "ts": "2026-11-29T19:23:04.723162+00:00",
     "value": 2843
+   },
+   {
+    "basis": "buyers24h",
+    "ts": "2026-11-30T01:59:24.487531+00:00",
+    "value": 2437
    }
   ],
-  "lastSeen": "2026-11-29T19:23:04.723162+00:00",
+  "lastSeen": "2026-11-30T01:59:24.487531+00:00",
   "lastSnapshot": {
-   "growthPct": 16.5,
-   "mcap": 571622.029176147,
-   "ts": "2026-11-29T19:23:04.723162+00:00",
-   "volume": 912977.939151449
+   "growthPct": -14.3,
+   "mcap": 458437.402899279,
+   "ts": "2026-11-30T01:59:24.487531+00:00",
+   "volume": 851168.338784585
   },
-  "positiveStreak": 1,
+  "positiveStreak": 0,
   "symbol": "STEADY"
  },
  "B2YpP21vQBESJ2jtnuhPujEUT61KVRxZ2X5gsDcUpump": {
@@ -22224,16 +22196,21 @@
     "basis": "buyers24h",
     "ts": "2026-11-29T19:23:04.723162+00:00",
     "value": 3340
+   },
+   {
+    "basis": "buyers24h",
+    "ts": "2026-11-30T01:59:24.487531+00:00",
+    "value": 2448
    }
   ],
-  "lastSeen": "2026-11-29T19:23:04.723162+00:00",
+  "lastSeen": "2026-11-30T01:59:24.487531+00:00",
   "lastSnapshot": {
-   "growthPct": 37.7,
-   "mcap": 203774.713912646,
-   "ts": "2026-11-29T19:23:04.723162+00:00",
-   "volume": 427284.14066404
+   "growthPct": -26.7,
+   "mcap": 170233.310410657,
+   "ts": "2026-11-30T01:59:24.487531+00:00",
+   "volume": 246579.404396167
   },
-  "positiveStreak": 1,
+  "positiveStreak": 0,
   "symbol": "XRP1000"
  },
  "Bf9i7oG8We16XBtgeAnNB9rDBnmCZPW37P7b6a9Hpump": {
@@ -25208,16 +25185,21 @@
     "basis": "buyers24h",
     "ts": "2026-11-29T19:23:04.723162+00:00",
     "value": 4309
+   },
+   {
+    "basis": "buyers24h",
+    "ts": "2026-11-30T01:59:24.487531+00:00",
+    "value": 3263
    }
   ],
-  "lastSeen": "2026-11-29T19:23:04.723162+00:00",
+  "lastSeen": "2026-11-30T01:59:24.487531+00:00",
   "lastSnapshot": {
-   "growthPct": 25.8,
-   "mcap": 497288.2134,
-   "ts": "2026-11-29T19:23:04.723162+00:00",
-   "volume": 1191719.14186785
+   "growthPct": -24.3,
+   "mcap": 449262.1598,
+   "ts": "2026-11-30T01:59:24.487531+00:00",
+   "volume": 996936.443655502
   },
-  "positiveStreak": 2,
+  "positiveStreak": 0,
   "symbol": "CEO"
  },
  "FpWWSqLNrjTTMDM41EXkvBmHBDkNdWrf9RwHL57xpump": {
@@ -25749,14 +25731,19 @@
     "basis": "buyers24h",
     "ts": "2026-11-29T19:23:04.723162+00:00",
     "value": 4076
+   },
+   {
+    "basis": "buyers24h",
+    "ts": "2026-11-30T01:59:24.487531+00:00",
+    "value": 2668
    }
   ],
-  "lastSeen": "2026-11-29T19:23:04.723162+00:00",
+  "lastSeen": "2026-11-30T01:59:24.487531+00:00",
   "lastSnapshot": {
-   "growthPct": -64.3,
-   "mcap": 789275.15729123,
-   "ts": "2026-11-29T19:23:04.723162+00:00",
-   "volume": 1057894.42597493
+   "growthPct": -34.5,
+   "mcap": 618028.492531772,
+   "ts": "2026-11-30T01:59:24.487531+00:00",
+   "volume": 753320.302225144
   },
   "positiveStreak": 0,
   "symbol": "MoonBoy"
@@ -27636,6 +27623,24 @@
   },
   "positiveStreak": 6,
   "symbol": "KCAT"
+ },
+ "MkjKUZCmynUhoULY9GfHedvv55UCVV4hb26Pskqpump": {
+  "history": [
+   {
+    "basis": "buyers24h",
+    "ts": "2026-11-30T01:59:24.487531+00:00",
+    "value": 3585
+   }
+  ],
+  "lastSeen": "2026-11-30T01:59:24.487531+00:00",
+  "lastSnapshot": {
+   "growthPct": null,
+   "mcap": 105005.0691,
+   "ts": "2026-11-30T01:59:24.487531+00:00",
+   "volume": 888028.36020763
+  },
+  "positiveStreak": 0,
+  "symbol": "Bully"
  },
  "PairUottr9sWf6REag62Y8xeFfrWSpL1F9zikNyqWLV": {
   "history": [
