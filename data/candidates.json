@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T01:52:45.282545+00:00",
+ "generatedAt": "2026-12-05T10:51:59.857654+00:00",
  "usdToEur": 0.9223,
  "usdToEurLive": true,
  "venue": "FOMO app",
@@ -34,63 +34,100 @@
   "maxVolumePerBuyerUsd": 2000
  },
  "counts": {
-  "discovered": 580,
-  "passedScreen": 4,
-  "shortlisted": 4,
+  "discovered": 498,
+  "passedScreen": 1,
+  "shortlisted": 1,
   "returned": 1
  },
  "rejectedBy": {
-  "market cap outside band": 507,
-  "liquidity too thin to exit": 19,
-  "outside the 6-72h window": 48,
-  "volume implausibly high against cap": 2
+  "market cap outside band": 428,
+  "liquidity too thin to exit": 35,
+  "outside the 6-72h window": 32,
+  "volume implausibly high against cap": 1,
+  "volume too low against cap": 1
  },
  "candidates": [
   {
-   "address": "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump",
-   "symbol": "Suzy",
-   "name": "\u0e2b\u0e21\u0e39\u0e0a\u0e32\u0e0b\u0e39",
-   "network": "solana",
-   "chain": "Solana",
-   "mcapUsd": 211709.646530417,
-   "liquidityUsd": 31824.2154,
-   "volume24hUsd": 2080226.53641271,
-   "buys": 23829,
-   "sells": 19778,
-   "buyers24h": 5168,
-   "createdAt": "2026-12-04T12:30:50+00:00",
-   "ageHours": 13.37,
-   "poolAddress": "8J8PNi7n269rFdxzyWzKDqgdT24tfrz38LBU38okTwWQ",
-   "volumePerBuyerUsd": 402.52,
-   "volMcapRatio": 9.83,
+   "address": "0xbcc08d83defafd003ec20dbab1de2bf9e9e5e880",
+   "symbol": "MRV",
+   "name": "Minerva",
+   "network": "robinhood",
+   "chain": "Robinhood Chain",
+   "mcapUsd": 236317.594574827,
+   "liquidityUsd": 33640.3677,
+   "volume24hUsd": 411022.128565584,
+   "buys": 3724,
+   "sells": 2709,
+   "buyers24h": 1643,
+   "createdAt": "2026-12-03T06:27:07+00:00",
+   "ageHours": 52.52,
+   "poolAddress": "0xf967a79f47a9a82d31f137d201319e997e8237ac39539d977b1657e8c1ce7b7c",
+   "volumePerBuyerUsd": 250.17,
+   "volMcapRatio": 1.74,
    "holderCount": null,
-   "growthPct": 8.1,
+   "growthPct": 27.1,
    "growthBasis": "buyers24h",
    "growthStatus": "measured",
-   "growthBefore": 4782,
-   "growthBeforeAt": "2026-12-04T19:14:52.724209+00:00",
-   "mcapChangePct": -32.6,
-   "volumeChangePct": 12.7,
-   "moves": [],
-   "isMover": false,
+   "growthBefore": 1293,
+   "growthBeforeAt": "2026-12-05T01:52:45.282545+00:00",
+   "mcapChangePct": -19.8,
+   "volumeChangePct": -5.7,
+   "moves": [
+    "participation growth jumped to +27.1%"
+   ],
+   "isMover": true,
    "positiveStreak": 1,
    "growthConfirmed": false,
-   "holderGrowthPct": 8.1,
+   "holderGrowthPct": 27.1,
    "holderGrowthStatus": "measured",
    "coingecko": null,
-   "mcapEur": 195256,
-   "liquidityEur": 29351,
-   "volume24hEur": 1918551,
-   "dexscreener": "https://dexscreener.com/solana/HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump"
+   "mcapEur": 217947,
+   "liquidityEur": 31025,
+   "volume24hEur": 379070,
+   "dexscreener": "https://dexscreener.com/robinhood/0xbcc08d83defafd003ec20dbab1de2bf9e9e5e880"
   }
  ],
- "movers": [],
+ "movers": [
+  {
+   "symbol": "MRV",
+   "chain": "Robinhood Chain",
+   "address": "0xbcc08d83defafd003ec20dbab1de2bf9e9e5e880",
+   "moves": [
+    "participation growth jumped to +27.1%"
+   ],
+   "mcapEur": 217947,
+   "volMcapRatio": 1.74,
+   "growthPct": 27.1,
+   "ageHours": 52.52,
+   "mcapChangePct": -19.8,
+   "volumeChangePct": -5.7,
+   "dexscreener": "https://dexscreener.com/robinhood/0xbcc08d83defafd003ec20dbab1de2bf9e9e5e880"
+  }
+ ],
  "moveThresholds": {
   "mcapPct": 25.0,
   "volumePct": 60.0,
   "growthPct": 8.0
  },
- "distribution": [],
+ "distribution": [
+  {
+   "market": "MEME",
+   "price": 0.000463,
+   "change24hPct": 20.26,
+   "dayVolumeUsd": 6501162,
+   "openInterest": 4359485772.0,
+   "fundingRate": -0.005,
+   "signals": [
+    "volume draining",
+    "open interest holding",
+    "ran up 24h"
+   ],
+   "volumeChangePct": -42.03,
+   "oiChangePct": 12.0,
+   "signalCount": 3,
+   "observations": 6
+  }
+ ],
  "distributionScreen": {
   "venue": "Hyperliquid perps (what FOMO routes to)",
   "minDayVolumeUsd": 5000000,
@@ -112,6 +149,10 @@
   {
    "stage": "networks",
    "message": "resolved Robinhood Chain -> robinhood (Robinhood)"
+  },
+  {
+   "stage": "discover:solana:trending_pools:p1",
+   "message": "HTTP 429 for https://api.geckoterminal.com/api/v2/networks/solana/trending_pools"
   }
  ]
 }
