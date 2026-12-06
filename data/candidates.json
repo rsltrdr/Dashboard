@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-06T01:45:07.117535+00:00",
- "usdToEur": 0.9228,
+ "generatedAt": "2026-12-06T10:30:57.999885+00:00",
+ "usdToEur": 0.9227,
  "usdToEurLive": true,
  "venue": "FOMO app",
  "networksScanned": [
@@ -34,73 +34,35 @@
   "maxVolumePerBuyerUsd": 2000
  },
  "counts": {
-  "discovered": 567,
-  "passedScreen": 5,
-  "shortlisted": 5,
-  "returned": 3
+  "discovered": 515,
+  "passedScreen": 2,
+  "shortlisted": 2,
+  "returned": 2
  },
  "rejectedBy": {
-  "outside the 6-72h window": 48,
-  "market cap outside band": 463,
-  "liquidity too thin to exit": 44,
-  "volume implausibly high against cap": 4,
-  "volume too low against cap": 3
+  "market cap outside band": 417,
+  "outside the 6-72h window": 56,
+  "liquidity too thin to exit": 39,
+  "volume concentrated in few wallets": 1
  },
  "candidates": [
   {
-   "address": "5pw5jABqGauY2eM34yij1UxvX2r1HGtkqyWRuZF9pump",
-   "symbol": "FEPE",
-   "name": "Pump Quantum Fepe",
-   "network": "solana",
-   "chain": "Solana",
-   "mcapUsd": 146689.2495,
-   "liquidityUsd": 24108.0342,
-   "volume24hUsd": 433122.496995992,
-   "buys": 5374,
-   "sells": 3227,
-   "buyers24h": 1957,
-   "createdAt": "2026-12-04T17:17:35+00:00",
-   "ageHours": 32.48,
-   "poolAddress": "2kL8RRToQjbs1n4oWzELA7G359Fmq4ADiMBrnzA8v8vj",
-   "volumePerBuyerUsd": 221.32,
-   "volMcapRatio": 2.95,
-   "holderCount": null,
-   "growthPct": 33.7,
-   "growthBasis": "buyers24h",
-   "growthStatus": "measured",
-   "growthBefore": 1464,
-   "growthBeforeAt": "2026-12-05T19:20:36.871598+00:00",
-   "mcapChangePct": -45.1,
-   "volumeChangePct": 40.5,
-   "moves": [],
-   "isMover": false,
-   "positiveStreak": 1,
-   "growthConfirmed": false,
-   "holderGrowthPct": 33.7,
-   "holderGrowthStatus": "measured",
-   "coingecko": null,
-   "mcapEur": 135365,
-   "liquidityEur": 22247,
-   "volume24hEur": 399685,
-   "dexscreener": "https://dexscreener.com/solana/5pw5jABqGauY2eM34yij1UxvX2r1HGtkqyWRuZF9pump"
-  },
-  {
-   "address": "5xpFkGq6bQ7YdBu55UNcqv75XUH3KMA5FqqtMgSupump",
+   "address": "0xcc14f3774769bc9c87e82fe8513c4a671ccc9468",
    "symbol": "Blep",
    "name": "Blep",
-   "network": "solana",
-   "chain": "Solana",
-   "mcapUsd": 165890.8202,
-   "liquidityUsd": 28963.0699,
-   "volume24hUsd": 1588442.16220208,
-   "buys": 30228,
-   "sells": 32447,
-   "buyers24h": 6294,
-   "createdAt": "2026-12-05T16:51:03+00:00",
-   "ageHours": 8.92,
-   "poolAddress": "AnrsZsvGXjzjGthi9H7bWy9Xr4RELdnwHKMS5cTfqVeR",
-   "volumePerBuyerUsd": 252.37,
-   "volMcapRatio": 9.58,
+   "network": "eth",
+   "chain": "Ethereum",
+   "mcapUsd": 214927.668000846,
+   "liquidityUsd": 33578.5317,
+   "volume24hUsd": 299363.685528208,
+   "buys": 600,
+   "sells": 221,
+   "buyers24h": 343,
+   "createdAt": "2026-12-06T02:38:23+00:00",
+   "ageHours": 7.9,
+   "poolAddress": "0x92c5ce7f85e2c48a410fe4780618a54abf025bdd4ec5b3f633d367a4101dc1cc",
+   "volumePerBuyerUsd": 872.78,
+   "volMcapRatio": 1.39,
    "holderCount": null,
    "growthPct": null,
    "growthBasis": "buyers24h",
@@ -111,29 +73,40 @@
    "growthConfirmed": false,
    "holderGrowthPct": null,
    "holderGrowthStatus": "first sighting",
-   "coingecko": null,
-   "mcapEur": 153084,
-   "liquidityEur": 26727,
-   "volume24hEur": 1465813,
-   "dexscreener": "https://dexscreener.com/solana/5xpFkGq6bQ7YdBu55UNcqv75XUH3KMA5FqqtMgSupump"
+   "coingecko": {
+    "id": "blep",
+    "categories": [
+     "Ethereum Ecosystem"
+    ],
+    "marketCapRank": null,
+    "priceChange24h": null,
+    "priceChange7d": null,
+    "athChangePct": -3.99945,
+    "twitterFollowers": null,
+    "url": "https://www.coingecko.com/en/coins/blep"
+   },
+   "mcapEur": 198321,
+   "liquidityEur": 30984,
+   "volume24hEur": 276233,
+   "dexscreener": "https://dexscreener.com/eth/0xcc14f3774769bc9c87e82fe8513c4a671ccc9468"
   },
   {
-   "address": "BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH",
-   "symbol": "OPCAT",
-   "name": "OP_CAT",
-   "network": "solana",
-   "chain": "Solana",
-   "mcapUsd": 267114.702617901,
-   "liquidityUsd": 45686.2867,
-   "volume24hUsd": 619412.064751469,
-   "buys": 4136,
-   "sells": 3195,
-   "buyers24h": 1422,
-   "createdAt": "2026-12-03T21:46:48+00:00",
-   "ageHours": 51.99,
-   "poolAddress": "GjTpwasQpHWQGCaCqG5V4WHfUWXxsWLD47giJ5qQVEHR",
-   "volumePerBuyerUsd": 435.59,
-   "volMcapRatio": 2.32,
+   "address": "0x8ca9a0d4a11bb7e67ab3c90052399d71e8483977",
+   "symbol": "SI",
+   "name": "Stark Inu",
+   "network": "eth",
+   "chain": "Ethereum",
+   "mcapUsd": 254515.12396096,
+   "liquidityUsd": 79689.7327,
+   "volume24hUsd": 222949.013515948,
+   "buys": 684,
+   "sells": 277,
+   "buyers24h": 468,
+   "createdAt": "2026-12-06T02:31:35+00:00",
+   "ageHours": 8.02,
+   "poolAddress": "0x53ac4252f3a5893a97bdcf78f6d6def30f177a6074bf59acfbe7bf3d7dd9e1f4",
+   "volumePerBuyerUsd": 476.39,
+   "volMcapRatio": 0.88,
    "holderCount": null,
    "growthPct": null,
    "growthBasis": "buyers24h",
@@ -145,10 +118,10 @@
    "holderGrowthPct": null,
    "holderGrowthStatus": "first sighting",
    "coingecko": null,
-   "mcapEur": 246493,
-   "liquidityEur": 42159,
-   "volume24hEur": 571593,
-   "dexscreener": "https://dexscreener.com/solana/BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH"
+   "mcapEur": 234850,
+   "liquidityEur": 73532,
+   "volume24hEur": 205722,
+   "dexscreener": "https://dexscreener.com/eth/0x8ca9a0d4a11bb7e67ab3c90052399d71e8483977"
   }
  ],
  "movers": [],
@@ -159,73 +132,36 @@
  },
  "distribution": [
   {
-   "market": "VVV",
-   "price": 23.898,
-   "change24hPct": 16.07,
-   "dayVolumeUsd": 17201840,
-   "openInterest": 2300514.6,
-   "fundingRate": 0.0001081934,
+   "market": "ALGO",
+   "price": 0.11807,
+   "change24hPct": 16.67,
+   "dayVolumeUsd": 19063119,
+   "openInterest": 46578096.0,
+   "fundingRate": -8.1055e-05,
    "signals": [
     "volume draining",
-    "open interest holding",
-    "ran up 24h",
-    "longs paying funding"
-   ],
-   "volumeChangePct": -20.87,
-   "oiChangePct": 0.3,
-   "signalCount": 4,
-   "observations": 13
-  },
-  {
-   "market": "GRAM",
-   "price": 0.77482,
-   "change24hPct": 14.34,
-   "dayVolumeUsd": 6430027,
-   "openInterest": 9242554.0,
-   "fundingRate": 3.0835e-06,
-   "signals": [
-    "volume draining",
-    "open interest holding",
-    "ran up 24h",
-    "longs paying funding"
-   ],
-   "volumeChangePct": -39.11,
-   "oiChangePct": 3.44,
-   "signalCount": 4,
-   "observations": 13
-  },
-  {
-   "market": "TRUMP",
-   "price": 0.7445,
-   "change24hPct": 11.63,
-   "dayVolumeUsd": 16952991,
-   "openInterest": 12052953.0,
-   "fundingRate": 1.25e-05,
-   "signals": [
-    "volume draining",
-    "open interest holding",
-    "ran up 24h",
-    "longs paying funding"
-   ],
-   "volumeChangePct": -35.42,
-   "oiChangePct": -2.29,
-   "signalCount": 4,
-   "observations": 13
-  },
-  {
-   "market": "kPEPE",
-   "price": 0.00304,
-   "change24hPct": 14.46,
-   "dayVolumeUsd": 14934469,
-   "openInterest": 3580492762.0,
-   "fundingRate": -0.0001070875,
-   "signals": [
-    "volume draining",
-    "open interest holding",
+    "price rolling over",
     "ran up 24h"
    ],
-   "volumeChangePct": -53.59,
-   "oiChangePct": 2.55,
+   "volumeChangePct": -14.63,
+   "oiChangePct": -7.87,
+   "signalCount": 3,
+   "observations": 13
+  },
+  {
+   "market": "XMR",
+   "price": 286.65,
+   "change24hPct": 10.56,
+   "dayVolumeUsd": 53304693,
+   "openInterest": 113866.33,
+   "fundingRate": 7.69944e-05,
+   "signals": [
+    "volume draining",
+    "ran up 24h",
+    "longs paying funding"
+   ],
+   "volumeChangePct": -11.27,
+   "oiChangePct": -6.49,
    "signalCount": 3,
    "observations": 13
   }
@@ -253,8 +189,8 @@
    "message": "resolved Robinhood Chain -> robinhood (Robinhood)"
   },
   {
-   "stage": "discover:solana:new_pools:p3",
-   "message": "HTTP 429 for https://api.geckoterminal.com/api/v2/networks/solana/new_pools"
+   "stage": "discover:solana:trending_pools:p1",
+   "message": "HTTP 429 for https://api.geckoterminal.com/api/v2/networks/solana/trending_pools"
   }
  ]
 }
