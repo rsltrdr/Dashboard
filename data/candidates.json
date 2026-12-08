@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-07T11:43:12.208642+00:00",
- "usdToEur": 0.9192,
+ "generatedAt": "2026-12-08T02:13:59.714793+00:00",
+ "usdToEur": 0.9199,
  "usdToEurLive": true,
  "venue": "FOMO app",
  "networksScanned": [
@@ -34,211 +34,18 @@
   "maxVolumePerBuyerUsd": 2000
  },
  "counts": {
-  "discovered": 525,
-  "passedScreen": 4,
-  "shortlisted": 4,
-  "returned": 4
+  "discovered": 517,
+  "passedScreen": 0,
+  "shortlisted": 0,
+  "returned": 0
  },
  "rejectedBy": {
-  "market cap outside band": 443,
-  "outside the 6-72h window": 47,
-  "volume implausibly high against cap": 5,
-  "liquidity too thin to exit": 26
+  "market cap outside band": 431,
+  "liquidity too thin to exit": 45,
+  "outside the 6-72h window": 41
  },
- "candidates": [
-  {
-   "address": "2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump",
-   "symbol": "Blip",
-   "name": "Blip",
-   "network": "solana",
-   "chain": "Solana",
-   "mcapUsd": 569486.713355765,
-   "liquidityUsd": 71526.9832,
-   "volume24hUsd": 3152226.92273141,
-   "buys": 37761,
-   "sells": 26281,
-   "buyers24h": 8807,
-   "createdAt": "2026-12-06T12:26:44+00:00",
-   "ageHours": 23.29,
-   "poolAddress": "2SsqUyn6b56CVFYPuntD7Yjz9XMZVVjEq6CFySjof46c",
-   "volumePerBuyerUsd": 357.92,
-   "volMcapRatio": 5.54,
-   "holderCount": null,
-   "growthPct": 10.0,
-   "growthBasis": "buyers24h",
-   "growthStatus": "measured",
-   "growthBefore": 8008,
-   "growthBeforeAt": "2026-12-07T01:55:17.896527+00:00",
-   "mcapChangePct": 101.0,
-   "volumeChangePct": 16.4,
-   "moves": [
-    "market cap +101%"
-   ],
-   "isMover": true,
-   "positiveStreak": 2,
-   "growthConfirmed": true,
-   "holderGrowthPct": 10.0,
-   "holderGrowthStatus": "measured",
-   "coingecko": {
-    "id": "blip",
-    "categories": [
-     "Solana Ecosystem",
-     "Pump.fun Ecosystem"
-    ],
-    "marketCapRank": 3164,
-    "priceChange24h": null,
-    "priceChange7d": null,
-    "athChangePct": -4.61023,
-    "twitterFollowers": null,
-    "url": "https://www.coingecko.com/en/coins/blip"
-   },
-   "mcapEur": 523469,
-   "liquidityEur": 65747,
-   "volume24hEur": 2897511,
-   "dexscreener": "https://dexscreener.com/solana/2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump"
-  },
-  {
-   "address": "6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump",
-   "symbol": "QBTC",
-   "name": "QUANTUM SAFE BITCOIN",
-   "network": "solana",
-   "chain": "Solana",
-   "mcapUsd": 169531.07119183,
-   "liquidityUsd": 27018.7068,
-   "volume24hUsd": 337425.847265656,
-   "buys": 5691,
-   "sells": 2703,
-   "buyers24h": 2217,
-   "createdAt": "2026-12-06T16:47:42+00:00",
-   "ageHours": 18.94,
-   "poolAddress": "8XCYgR5xjribxgmvmLeGD6xtKXwLHfVE9A9bYcJSQUHa",
-   "volumePerBuyerUsd": 152.2,
-   "volMcapRatio": 1.99,
-   "holderCount": null,
-   "growthPct": 52.4,
-   "growthBasis": "buyers24h",
-   "growthStatus": "measured",
-   "growthBefore": 1455,
-   "growthBeforeAt": "2026-12-07T01:55:17.896527+00:00",
-   "mcapChangePct": 5.3,
-   "volumeChangePct": 42.5,
-   "moves": [],
-   "isMover": false,
-   "positiveStreak": 1,
-   "growthConfirmed": false,
-   "holderGrowthPct": 52.4,
-   "holderGrowthStatus": "measured",
-   "coingecko": null,
-   "mcapEur": 155832,
-   "liquidityEur": 24835,
-   "volume24hEur": 310160,
-   "dexscreener": "https://dexscreener.com/solana/6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump"
-  },
-  {
-   "address": "0xe474ba2162830566c3016ffc622988f8d8911235",
-   "symbol": "AMC",
-   "name": "A Meme Coin",
-   "network": "eth",
-   "chain": "Ethereum",
-   "mcapUsd": 499185.8294,
-   "liquidityUsd": 53666.3413,
-   "volume24hUsd": 266192.353759694,
-   "buys": 807,
-   "sells": 203,
-   "buyers24h": 407,
-   "createdAt": "2026-12-07T05:31:59+00:00",
-   "ageHours": 6.23,
-   "poolAddress": "0x855aaddfdb96cfaaf6088185ad71e95aebd7cf4a389037ce6aea95643ce3a002",
-   "volumePerBuyerUsd": 654.04,
-   "volMcapRatio": 0.53,
-   "holderCount": null,
-   "growthPct": null,
-   "growthBasis": "buyers24h",
-   "growthStatus": "first sighting",
-   "moves": [],
-   "isMover": false,
-   "positiveStreak": 0,
-   "growthConfirmed": false,
-   "holderGrowthPct": null,
-   "holderGrowthStatus": "first sighting",
-   "coingecko": null,
-   "mcapEur": 458849,
-   "liquidityEur": 49330,
-   "volume24hEur": 244683,
-   "dexscreener": "https://dexscreener.com/eth/0xe474ba2162830566c3016ffc622988f8d8911235"
-  },
-  {
-   "address": "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump",
-   "symbol": "Suzy",
-   "name": "\u0e2b\u0e21\u0e39\u0e0a\u0e32\u0e0b\u0e39",
-   "network": "solana",
-   "chain": "Solana",
-   "mcapUsd": 460875.759646979,
-   "liquidityUsd": 51495.5072,
-   "volume24hUsd": 242237.492944519,
-   "buys": 2252,
-   "sells": 2200,
-   "buyers24h": 811,
-   "createdAt": "2026-12-04T12:30:50+00:00",
-   "ageHours": 71.23,
-   "poolAddress": "8J8PNi7n269rFdxzyWzKDqgdT24tfrz38LBU38okTwWQ",
-   "volumePerBuyerUsd": 298.69,
-   "volMcapRatio": 0.53,
-   "holderCount": null,
-   "growthPct": -84.3,
-   "growthBasis": "buyers24h",
-   "growthStatus": "measured",
-   "growthBefore": 5168,
-   "growthBeforeAt": "2026-12-05T01:52:45.282545+00:00",
-   "mcapChangePct": 117.7,
-   "volumeChangePct": -88.4,
-   "moves": [
-    "market cap +118%"
-   ],
-   "isMover": true,
-   "positiveStreak": 0,
-   "growthConfirmed": false,
-   "holderGrowthPct": -84.3,
-   "holderGrowthStatus": "measured",
-   "coingecko": null,
-   "mcapEur": 423635,
-   "liquidityEur": 47334,
-   "volume24hEur": 222663,
-   "dexscreener": "https://dexscreener.com/solana/HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump"
-  }
- ],
- "movers": [
-  {
-   "symbol": "Blip",
-   "chain": "Solana",
-   "address": "2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump",
-   "moves": [
-    "market cap +101%"
-   ],
-   "mcapEur": 523469,
-   "volMcapRatio": 5.54,
-   "growthPct": 10.0,
-   "ageHours": 23.29,
-   "mcapChangePct": 101.0,
-   "volumeChangePct": 16.4,
-   "dexscreener": "https://dexscreener.com/solana/2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump"
-  },
-  {
-   "symbol": "Suzy",
-   "chain": "Solana",
-   "address": "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump",
-   "moves": [
-    "market cap +118%"
-   ],
-   "mcapEur": 423635,
-   "volMcapRatio": 0.53,
-   "growthPct": -84.3,
-   "ageHours": 71.23,
-   "mcapChangePct": 117.7,
-   "volumeChangePct": -88.4,
-   "dexscreener": "https://dexscreener.com/solana/HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump"
-  }
- ],
+ "candidates": [],
+ "movers": [],
  "moveThresholds": {
   "mcapPct": 25.0,
   "volumePct": 60.0,
@@ -266,6 +73,10 @@
   {
    "stage": "networks",
    "message": "resolved Robinhood Chain -> robinhood (Robinhood)"
+  },
+  {
+   "stage": "discover:solana:trending_pools:p1",
+   "message": "HTTP 429 for https://api.geckoterminal.com/api/v2/networks/solana/trending_pools"
   }
  ]
 }
