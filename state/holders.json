@@ -4516,34 +4516,6 @@
   "positiveStreak": 0,
   "symbol": "IDLEX"
  },
- "0x535b61dd65baf00c75c0b218c791657e69eb529e": {
-  "history": [
-   {
-    "basis": "buyers24h",
-    "ts": "2026-09-17T09:31:29.965770+00:00",
-    "value": 165
-   },
-   {
-    "basis": "buyers24h",
-    "ts": "2026-09-17T10:30:35.967677+00:00",
-    "value": 169
-   },
-   {
-    "basis": "buyers24h",
-    "ts": "2026-09-17T11:30:14.577008+00:00",
-    "value": 169
-   }
-  ],
-  "lastSeen": "2026-09-17T11:30:14.577008+00:00",
-  "lastSnapshot": {
-   "growthPct": 0.0,
-   "mcap": 55105.16696,
-   "ts": "2026-09-17T11:30:14.577008+00:00",
-   "volume": 41514.0656261948
-  },
-  "positiveStreak": 0,
-  "symbol": "VPAD"
- },
  "0x55f894413ffedef2343ed2946dd2a5eeaf227777": {
   "history": [
    {
@@ -7137,69 +7109,6 @@
   },
   "positiveStreak": 0,
   "symbol": "VRAX"
- },
- "0x948647a06a6422dceea3711297f82aef68ec641c": {
-  "history": [
-   {
-    "basis": "buyers24h",
-    "ts": "2026-09-17T02:30:53.181507+00:00",
-    "value": 505
-   },
-   {
-    "basis": "buyers24h",
-    "ts": "2026-09-17T03:31:32.502805+00:00",
-    "value": 466
-   },
-   {
-    "basis": "buyers24h",
-    "ts": "2026-09-17T04:31:48.533126+00:00",
-    "value": 427
-   },
-   {
-    "basis": "buyers24h",
-    "ts": "2026-09-17T05:30:20.800714+00:00",
-    "value": 396
-   },
-   {
-    "basis": "buyers24h",
-    "ts": "2026-09-17T06:37:44.818812+00:00",
-    "value": 377
-   },
-   {
-    "basis": "buyers24h",
-    "ts": "2026-09-17T07:32:09.876882+00:00",
-    "value": 363
-   },
-   {
-    "basis": "buyers24h",
-    "ts": "2026-09-17T08:32:15.513692+00:00",
-    "value": 325
-   },
-   {
-    "basis": "buyers24h",
-    "ts": "2026-09-17T09:31:29.965770+00:00",
-    "value": 304
-   },
-   {
-    "basis": "buyers24h",
-    "ts": "2026-09-17T10:30:35.967677+00:00",
-    "value": 297
-   },
-   {
-    "basis": "buyers24h",
-    "ts": "2026-09-17T11:30:14.577008+00:00",
-    "value": 289
-   }
-  ],
-  "lastSeen": "2026-09-17T11:30:14.577008+00:00",
-  "lastSnapshot": {
-   "growthPct": -2.7,
-   "mcap": 79247.6217418346,
-   "ts": "2026-09-17T11:30:14.577008+00:00",
-   "volume": 114350.799626745
-  },
-  "positiveStreak": 0,
-  "symbol": "WAIFU"
  },
  "0x954f81c9bdce955619e8533bc5fdd9d0503cf8b4": {
   "history": [
@@ -9936,6 +9845,24 @@
   },
   "positiveStreak": 0,
   "symbol": "MINIMAL"
+ },
+ "0xc39f6805baec6907a436f34cacd8c143eb702d60": {
+  "history": [
+   {
+    "basis": "buyers24h",
+    "ts": "2026-12-14T15:46:44.088230+00:00",
+    "value": 442
+   }
+  ],
+  "lastSeen": "2026-12-14T15:46:44.088230+00:00",
+  "lastSnapshot": {
+   "growthPct": null,
+   "mcap": 177651.5177,
+   "ts": "2026-12-14T15:46:44.088230+00:00",
+   "volume": 405680.444410363
+  },
+  "positiveStreak": 0,
+  "symbol": "WARTIME"
  },
  "0xc438821d5937e5246a50f877311a74e40f82eb87": {
   "history": [
@@ -20401,6 +20328,24 @@
   "positiveStreak": 0,
   "symbol": "KIN"
  },
+ "BfYb7sdw9kLajKh4iRdtD4LT2bGgjN5k2MV7mPJ1ETCH": {
+  "history": [
+   {
+    "basis": "buyers24h",
+    "ts": "2026-12-14T15:46:44.088230+00:00",
+    "value": 1399
+   }
+  ],
+  "lastSeen": "2026-12-14T15:46:44.088230+00:00",
+  "lastSnapshot": {
+   "growthPct": null,
+   "mcap": 204279.5789,
+   "ts": "2026-12-14T15:46:44.088230+00:00",
+   "volume": 562715.945566164
+  },
+  "positiveStreak": 0,
+  "symbol": "BCAT"
+ },
  "BizeLNXEQjrTjmtQbNA6Qi22h5HKQe9Gjwys3ZkT1Nc9": {
   "history": [
    {
@@ -24738,14 +24683,19 @@
     "basis": "buyers24h",
     "ts": "2026-12-14T01:04:08.866454+00:00",
     "value": 2521
+   },
+   {
+    "basis": "buyers24h",
+    "ts": "2026-12-14T15:46:44.088230+00:00",
+    "value": 2075
    }
   ],
-  "lastSeen": "2026-12-14T01:04:08.866454+00:00",
+  "lastSeen": "2026-12-14T15:46:44.088230+00:00",
   "lastSnapshot": {
-   "growthPct": -30.9,
-   "mcap": 876592.259083213,
-   "ts": "2026-12-14T01:04:08.866454+00:00",
-   "volume": 1783192.28538117
+   "growthPct": -17.7,
+   "mcap": 944541.039565465,
+   "ts": "2026-12-14T15:46:44.088230+00:00",
+   "volume": 1495567.28274899
   },
   "positiveStreak": 0,
   "symbol": "CALYPSO"
