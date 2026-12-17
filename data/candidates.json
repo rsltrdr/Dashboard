@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-17T19:05:42.338871+00:00",
- "usdToEur": 0.9326,
+ "generatedAt": "2026-12-17T22:52:24.426055+00:00",
+ "usdToEur": 0.9312,
  "usdToEurLive": true,
  "venue": "FOMO app",
  "networksScanned": [
@@ -34,89 +34,18 @@
   "maxVolumePerBuyerUsd": 2000
  },
  "counts": {
-  "discovered": 559,
-  "passedScreen": 4,
-  "shortlisted": 4,
-  "returned": 2
+  "discovered": 567,
+  "passedScreen": 2,
+  "shortlisted": 2,
+  "returned": 0
  },
  "rejectedBy": {
-  "market cap outside band": 449,
+  "market cap outside band": 456,
   "liquidity too thin to exit": 36,
-  "volume implausibly high against cap": 7,
-  "outside the 6-72h window": 63
+  "volume implausibly high against cap": 5,
+  "outside the 6-72h window": 68
  },
- "candidates": [
-  {
-   "address": "7TQR99HRSvHBV5eqW57AMFjmtEch28bxuzuKAcasQo5c",
-   "symbol": "Blanda",
-   "name": "Blanda",
-   "network": "solana",
-   "chain": "Solana",
-   "mcapUsd": 183683.112492957,
-   "liquidityUsd": 27457.1098,
-   "volume24hUsd": 1148611.77052478,
-   "buys": 16016,
-   "sells": 11105,
-   "buyers24h": 3750,
-   "createdAt": "2026-12-16T20:24:37+00:00",
-   "ageHours": 22.69,
-   "poolAddress": "8568AmsdCRfwgV4Ch7yxdsQUK7xbshd2MfjzuTb5EB8u",
-   "volumePerBuyerUsd": 306.3,
-   "volMcapRatio": 6.25,
-   "holderCount": null,
-   "growthPct": 10.7,
-   "growthBasis": "buyers24h",
-   "growthStatus": "measured",
-   "growthBefore": 3388,
-   "growthBeforeAt": "2026-12-17T13:22:31.018390+00:00",
-   "mcapChangePct": 21.8,
-   "volumeChangePct": 9.9,
-   "moves": [],
-   "isMover": false,
-   "positiveStreak": 2,
-   "growthConfirmed": true,
-   "holderGrowthPct": 10.7,
-   "holderGrowthStatus": "measured",
-   "coingecko": null,
-   "mcapEur": 171303,
-   "liquidityEur": 25606,
-   "volume24hEur": 1071193,
-   "dexscreener": "https://dexscreener.com/solana/7TQR99HRSvHBV5eqW57AMFjmtEch28bxuzuKAcasQo5c"
-  },
-  {
-   "address": "63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump",
-   "symbol": "DMR",
-   "name": "DeadManRolln",
-   "network": "solana",
-   "chain": "Solana",
-   "mcapUsd": 290830.933576716,
-   "liquidityUsd": 44996.8377,
-   "volume24hUsd": 763318.904567242,
-   "buys": 8153,
-   "sells": 7721,
-   "buyers24h": 1856,
-   "createdAt": "2026-12-15T19:06:41+00:00",
-   "ageHours": 47.99,
-   "poolAddress": "84ur2ZfNvubS6cw8WzRGFfiUQLioYw7c81NuR7ctfsh7",
-   "volumePerBuyerUsd": 411.27,
-   "volMcapRatio": 2.62,
-   "holderCount": null,
-   "growthPct": null,
-   "growthBasis": "buyers24h",
-   "growthStatus": "first sighting",
-   "moves": [],
-   "isMover": false,
-   "positiveStreak": 0,
-   "growthConfirmed": false,
-   "holderGrowthPct": null,
-   "holderGrowthStatus": "first sighting",
-   "coingecko": null,
-   "mcapEur": 271228,
-   "liquidityEur": 41964,
-   "volume24hEur": 711870,
-   "dexscreener": "https://dexscreener.com/solana/63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump"
-  }
- ],
+ "candidates": [],
  "movers": [],
  "moveThresholds": {
   "mcapPct": 25.0,
@@ -125,88 +54,19 @@
  },
  "distribution": [
   {
-   "market": "LIT",
-   "price": 2.515373,
-   "change24hPct": 12.02,
-   "dayVolumeUsd": 20613677,
-   "openInterest": 27181448.0,
-   "fundingRate": 1.25e-05,
-   "signals": [
-    "volume draining",
-    "open interest holding",
-    "ran up 24h",
-    "longs paying funding"
-   ],
-   "volumeChangePct": -13.15,
-   "oiChangePct": -0.73,
-   "signalCount": 4,
-   "observations": 13
-  },
-  {
    "market": "ENA",
-   "price": 0.11719,
-   "change24hPct": 15.5,
-   "dayVolumeUsd": 27544475,
-   "openInterest": 352258498.0,
+   "price": 0.11905,
+   "change24hPct": 18.29,
+   "dayVolumeUsd": 27475165,
+   "openInterest": 350291578.0,
    "fundingRate": 1.25e-05,
    "signals": [
     "open interest holding",
     "ran up 24h",
     "longs paying funding"
    ],
-   "volumeChangePct": 35.71,
-   "oiChangePct": 7.78,
-   "signalCount": 3,
-   "observations": 13
-  },
-  {
-   "market": "FARTCOIN",
-   "price": 0.06805,
-   "change24hPct": 11.28,
-   "dayVolumeUsd": 20437804,
-   "openInterest": 133632328.2,
-   "fundingRate": 1.25e-05,
-   "signals": [
-    "open interest holding",
-    "ran up 24h",
-    "longs paying funding"
-   ],
-   "volumeChangePct": 1.99,
-   "oiChangePct": -2.09,
-   "signalCount": 3,
-   "observations": 13
-  },
-  {
-   "market": "LINK",
-   "price": 7.5897,
-   "change24hPct": 10.51,
-   "dayVolumeUsd": 9380131,
-   "openInterest": 3782916.8,
-   "fundingRate": 1.25e-05,
-   "signals": [
-    "open interest holding",
-    "ran up 24h",
-    "longs paying funding"
-   ],
-   "volumeChangePct": 5.94,
-   "oiChangePct": -1.31,
-   "signalCount": 3,
-   "observations": 13
-  },
-  {
-   "market": "PUMP",
-   "price": 0.002572,
-   "change24hPct": 10.43,
-   "dayVolumeUsd": 15680576,
-   "openInterest": 17967782580.0,
-   "fundingRate": 1.25e-05,
-   "signals": [
-    "open interest holding",
-    "ran up 24h",
-    "longs paying funding"
-   ],
-   "volumeChangePct": 14.22,
-   "oiChangePct": 4.21,
+   "volumeChangePct": -0.25,
+   "oiChangePct": -0.56,
    "signalCount": 3,
    "observations": 13
   }
