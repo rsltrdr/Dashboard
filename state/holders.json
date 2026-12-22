@@ -3279,34 +3279,6 @@
   "positiveStreak": 0,
   "symbol": "\u5e01\u5b89\u4e2d\u79cb"
  },
- "0x42440bb09f331676f498e4296efe6044216b69c0": {
-  "history": [
-   {
-    "basis": "buyers24h",
-    "ts": "2026-09-23T06:36:59.896748+00:00",
-    "value": 552
-   },
-   {
-    "basis": "buyers24h",
-    "ts": "2026-09-23T07:31:16.645894+00:00",
-    "value": 555
-   },
-   {
-    "basis": "buyers24h",
-    "ts": "2026-09-23T08:31:49.651926+00:00",
-    "value": 557
-   }
-  ],
-  "lastSeen": "2026-09-23T08:31:49.651926+00:00",
-  "lastSnapshot": {
-   "growthPct": 0.4,
-   "mcap": 175177.3361,
-   "ts": "2026-09-23T08:31:49.651926+00:00",
-   "volume": 561340.591012626
-  },
-  "positiveStreak": 2,
-  "symbol": "PRP"
- },
  "0x4339e60cd4725e9b5b4c93d01d5d50004dbe0686": {
   "history": [
    {
@@ -10017,16 +9989,21 @@
     "basis": "buyers24h",
     "ts": "2026-12-22T16:55:25.174270+00:00",
     "value": 719
+   },
+   {
+    "basis": "buyers24h",
+    "ts": "2026-12-22T22:07:16.234544+00:00",
+    "value": 465
    }
   ],
-  "lastSeen": "2026-12-22T16:55:25.174270+00:00",
+  "lastSeen": "2026-12-22T22:07:16.234544+00:00",
   "lastSnapshot": {
-   "growthPct": 18.3,
-   "mcap": 414287.2121,
-   "ts": "2026-12-22T16:55:25.174270+00:00",
-   "volume": 794958.612053986
+   "growthPct": -35.3,
+   "mcap": 426338.681,
+   "ts": "2026-12-22T22:07:16.234544+00:00",
+   "volume": 536006.486878619
   },
-  "positiveStreak": 2,
+  "positiveStreak": 0,
   "symbol": "RATTLE"
  },
  "0xe2c58680f2bf7e669e80c76c2248d67740be1e86": {
@@ -14817,6 +14794,24 @@
   },
   "positiveStreak": 0,
   "symbol": "BULLHARIS"
+ },
+ "6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump": {
+  "history": [
+   {
+    "basis": "buyers24h",
+    "ts": "2026-12-22T22:07:16.234544+00:00",
+    "value": 3025
+   }
+  ],
+  "lastSeen": "2026-12-22T22:07:16.234544+00:00",
+  "lastSnapshot": {
+   "growthPct": null,
+   "mcap": 142292.255,
+   "ts": "2026-12-22T22:07:16.234544+00:00",
+   "volume": 1064006.93621144
+  },
+  "positiveStreak": 0,
+  "symbol": "GRINCH"
  },
  "6nGocDUtGSJoSz1gUPgFGTpHtUSK3s7FN6zhB6AfLoat": {
   "history": [
