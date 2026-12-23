@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-23T17:56:37.898836+00:00",
- "usdToEur": 0.9357,
+ "generatedAt": "2026-12-23T23:10:47.488370+00:00",
+ "usdToEur": 0.9359,
  "usdToEurLive": true,
  "venue": "FOMO app",
  "networksScanned": [
@@ -34,150 +34,26 @@
   "maxVolumePerBuyerUsd": 2000
  },
  "counts": {
-  "discovered": 551,
-  "passedScreen": 3,
-  "shortlisted": 3,
-  "returned": 2
+  "discovered": 478,
+  "passedScreen": 1,
+  "shortlisted": 1,
+  "returned": 0
  },
  "rejectedBy": {
-  "outside the 6-72h window": 64,
-  "market cap outside band": 451,
-  "liquidity too thin to exit": 22,
-  "volume implausibly high against cap": 9,
-  "volume concentrated in few wallets": 1,
+  "liquidity too thin to exit": 36,
+  "market cap outside band": 384,
+  "outside the 6-72h window": 55,
+  "volume implausibly high against cap": 1,
   "volume too low against cap": 1
  },
- "candidates": [
-  {
-   "address": "2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv",
-   "symbol": "ZSHIB",
-   "name": "Anonymous Shiba",
-   "network": "solana",
-   "chain": "Solana",
-   "mcapUsd": 190491.963212823,
-   "liquidityUsd": 28658.0196,
-   "volume24hUsd": 674906.715393483,
-   "buys": 3968,
-   "sells": 3190,
-   "buyers24h": 1651,
-   "createdAt": "2026-12-22T22:06:08+00:00",
-   "ageHours": 19.85,
-   "poolAddress": "6ctZeeUB8NzDirtDt7VZtyUEFUvwAqXs5LQtj6ejuWpy",
-   "volumePerBuyerUsd": 408.79,
-   "volMcapRatio": 3.54,
-   "holderCount": null,
-   "growthPct": 17.7,
-   "growthBasis": "buyers24h",
-   "growthStatus": "measured",
-   "growthBefore": 1403,
-   "growthBeforeAt": "2026-12-23T10:20:56.127820+00:00",
-   "mcapChangePct": -23.0,
-   "volumeChangePct": 24.9,
-   "moves": [],
-   "isMover": false,
-   "positiveStreak": 1,
-   "growthConfirmed": false,
-   "holderGrowthPct": 17.7,
-   "holderGrowthStatus": "measured",
-   "coingecko": null,
-   "mcapEur": 178253,
-   "liquidityEur": 26817,
-   "volume24hEur": 631543,
-   "dexscreener": "https://dexscreener.com/solana/2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv"
-  },
-  {
-   "address": "H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ",
-   "symbol": "DOUGH",
-   "name": "Dough",
-   "network": "solana",
-   "chain": "Solana",
-   "mcapUsd": 110552.968923806,
-   "liquidityUsd": 22829.4783,
-   "volume24hUsd": 803993.239565884,
-   "buys": 14203,
-   "sells": 10529,
-   "buyers24h": 3319,
-   "createdAt": "2026-12-23T04:12:45+00:00",
-   "ageHours": 13.74,
-   "poolAddress": "6by2FHgAahy5YFaLuEDQWB6UimcFdVys2eZaAU8JuAc1",
-   "volumePerBuyerUsd": 242.24,
-   "volMcapRatio": 7.27,
-   "holderCount": null,
-   "growthPct": null,
-   "growthBasis": "buyers24h",
-   "growthStatus": "first sighting",
-   "moves": [],
-   "isMover": false,
-   "positiveStreak": 0,
-   "growthConfirmed": false,
-   "holderGrowthPct": null,
-   "holderGrowthStatus": "first sighting",
-   "coingecko": null,
-   "mcapEur": 103450,
-   "liquidityEur": 21363,
-   "volume24hEur": 752336,
-   "dexscreener": "https://dexscreener.com/solana/H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ"
-  }
- ],
+ "candidates": [],
  "movers": [],
  "moveThresholds": {
   "mcapPct": 25.0,
   "volumePct": 60.0,
   "growthPct": 8.0
  },
- "distribution": [
-  {
-   "market": "ZEC",
-   "price": 700.785,
-   "change24hPct": 17.55,
-   "dayVolumeUsd": 1482271913,
-   "openInterest": 388277.28,
-   "fundingRate": 1.25e-05,
-   "signals": [
-    "price rolling over",
-    "ran up 24h",
-    "longs paying funding"
-   ],
-   "volumeChangePct": 11.6,
-   "oiChangePct": -4.82,
-   "signalCount": 3,
-   "observations": 13
-  },
-  {
-   "market": "WLD",
-   "price": 0.26339,
-   "change24hPct": 11.35,
-   "dayVolumeUsd": 16100590,
-   "openInterest": 106572879.8,
-   "fundingRate": -1.6835e-06,
-   "signals": [
-    "volume draining",
-    "open interest holding",
-    "ran up 24h"
-   ],
-   "volumeChangePct": -17.18,
-   "oiChangePct": 0.47,
-   "signalCount": 3,
-   "observations": 13
-  },
-  {
-   "market": "ENA",
-   "price": 0.128135,
-   "change24hPct": 10.92,
-   "dayVolumeUsd": 23544821,
-   "openInterest": 360557998.0,
-   "fundingRate": 1.25e-05,
-   "signals": [
-    "open interest holding",
-    "ran up 24h",
-    "longs paying funding"
-   ],
-   "volumeChangePct": 8.56,
-   "oiChangePct": 1.27,
-   "signalCount": 3,
-   "observations": 13
-  }
- ],
+ "distribution": [],
  "distributionScreen": {
   "venue": "Hyperliquid perps (what FOMO routes to)",
   "minDayVolumeUsd": 5000000,
@@ -199,6 +75,14 @@
   {
    "stage": "networks",
    "message": "resolved Robinhood Chain -> robinhood (Robinhood)"
+  },
+  {
+   "stage": "discover:solana:new_pools:p2",
+   "message": "HTTP 429 for https://api.geckoterminal.com/api/v2/networks/solana/new_pools"
+  },
+  {
+   "stage": "discover:solana:trending_pools:p1",
+   "message": "HTTP 429 for https://api.geckoterminal.com/api/v2/networks/solana/trending_pools"
   }
  ]
 }
