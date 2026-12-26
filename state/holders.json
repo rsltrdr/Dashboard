@@ -4138,6 +4138,24 @@
   "positiveStreak": 0,
   "symbol": "GOAT"
  },
+ "0x6d0f41febd1f75a5ba9009548c74324332c8dc7b": {
+  "history": [
+   {
+    "basis": "buyers24h",
+    "ts": "2026-12-26T01:17:18.159701+00:00",
+    "value": 508
+   }
+  ],
+  "lastSeen": "2026-12-26T01:17:18.159701+00:00",
+  "lastSnapshot": {
+   "growthPct": null,
+   "mcap": 142187.983,
+   "ts": "2026-12-26T01:17:18.159701+00:00",
+   "volume": 445711.366235032
+  },
+  "positiveStreak": 0,
+  "symbol": "FUKU"
+ },
  "0x6da6aad879fbbebb1ae83e26270acb3e129cbec1": {
   "history": [
    {
@@ -10351,64 +10369,6 @@
   "positiveStreak": 0,
   "symbol": "HRX"
  },
- "0xfd7c08e130d95b26c80f4cc8ffdb2ffb189fe2b2": {
-  "history": [
-   {
-    "basis": "buyers24h",
-    "ts": "2026-09-25T11:30:41.713797+00:00",
-    "value": 5788
-   },
-   {
-    "basis": "buyers24h",
-    "ts": "2026-09-25T12:36:48.569666+00:00",
-    "value": 5800
-   },
-   {
-    "basis": "buyers24h",
-    "ts": "2026-09-25T13:32:11.153922+00:00",
-    "value": 5799
-   },
-   {
-    "basis": "buyers24h",
-    "ts": "2026-09-25T14:32:36.564021+00:00",
-    "value": 5791
-   },
-   {
-    "basis": "buyers24h",
-    "ts": "2026-09-25T16:32:45.576044+00:00",
-    "value": 9166
-   },
-   {
-    "basis": "buyers24h",
-    "ts": "2026-09-25T17:30:14.604869+00:00",
-    "value": 9485
-   },
-   {
-    "basis": "buyers24h",
-    "ts": "2026-09-25T18:32:45.872810+00:00",
-    "value": 9480
-   },
-   {
-    "basis": "buyers24h",
-    "ts": "2026-09-25T19:28:21.793323+00:00",
-    "value": 8445
-   },
-   {
-    "basis": "buyers24h",
-    "ts": "2026-09-25T20:29:48.759071+00:00",
-    "value": 7768
-   }
-  ],
-  "lastSeen": "2026-09-25T20:29:48.759071+00:00",
-  "lastSnapshot": {
-   "growthPct": -8.0,
-   "mcap": 28880.55093,
-   "ts": "2026-09-25T20:29:48.759071+00:00",
-   "volume": 58392.1402181921
-  },
-  "positiveStreak": 0,
-  "symbol": "WUG"
- },
  "0xfde7c90c5da4b761dfb20db69f43b3171fa76f9f": {
   "history": [
    {
@@ -12507,16 +12467,21 @@
     "basis": "buyers24h",
     "ts": "2026-12-25T14:51:26.696890+00:00",
     "value": 13123
+   },
+   {
+    "basis": "buyers24h",
+    "ts": "2026-12-26T01:17:18.159701+00:00",
+    "value": 14074
    }
   ],
-  "lastSeen": "2026-12-25T14:51:26.696890+00:00",
+  "lastSeen": "2026-12-26T01:17:18.159701+00:00",
   "lastSnapshot": {
-   "growthPct": null,
-   "mcap": 313206.499600475,
-   "ts": "2026-12-25T14:51:26.696890+00:00",
-   "volume": 1347562.2198638
+   "growthPct": 7.2,
+   "mcap": 383547.339823698,
+   "ts": "2026-12-26T01:17:18.159701+00:00",
+   "volume": 3290287.1581601
   },
-  "positiveStreak": 0,
+  "positiveStreak": 1,
   "symbol": "SANT"
  },
  "4Di56UJzpnb7E4D7aLXFf7aLF5TrpJYv9Q3mR398pump": {
@@ -16302,16 +16267,21 @@
     "basis": "buyers24h",
     "ts": "2026-12-25T20:37:13.377219+00:00",
     "value": 13152
+   },
+   {
+    "basis": "buyers24h",
+    "ts": "2026-12-26T01:17:18.159701+00:00",
+    "value": 13369
    }
   ],
-  "lastSeen": "2026-12-25T20:37:13.377219+00:00",
+  "lastSeen": "2026-12-26T01:17:18.159701+00:00",
   "lastSnapshot": {
-   "growthPct": 3.6,
-   "mcap": 302361.154621967,
-   "ts": "2026-12-25T20:37:13.377219+00:00",
-   "volume": 2756413.42499399
+   "growthPct": 1.6,
+   "mcap": 349271.216564429,
+   "ts": "2026-12-26T01:17:18.159701+00:00",
+   "volume": 3038529.73959737
   },
-  "positiveStreak": 1,
+  "positiveStreak": 2,
   "symbol": "JESUS"
  },
  "92BVgXufGjaMUyANA97dvg8LqNb5VMg2wgRfve9tPdCG": {
@@ -22140,14 +22110,19 @@
     "basis": "buyers24h",
     "ts": "2026-12-25T20:37:13.377219+00:00",
     "value": 878
+   },
+   {
+    "basis": "buyers24h",
+    "ts": "2026-12-26T01:17:18.159701+00:00",
+    "value": 787
    }
   ],
-  "lastSeen": "2026-12-25T20:37:13.377219+00:00",
+  "lastSeen": "2026-12-26T01:17:18.159701+00:00",
   "lastSnapshot": {
-   "growthPct": -7.0,
-   "mcap": 224625.039710581,
-   "ts": "2026-12-25T20:37:13.377219+00:00",
-   "volume": 291631.331860551
+   "growthPct": -10.4,
+   "mcap": 190806.709726091,
+   "ts": "2026-12-26T01:17:18.159701+00:00",
+   "volume": 242425.489560474
   },
   "positiveStreak": 0,
   "symbol": "DOUGH"
