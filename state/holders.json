@@ -4144,16 +4144,21 @@
     "basis": "buyers24h",
     "ts": "2026-12-26T01:17:18.159701+00:00",
     "value": 508
+   },
+   {
+    "basis": "buyers24h",
+    "ts": "2026-12-26T07:23:02.883214+00:00",
+    "value": 560
    }
   ],
-  "lastSeen": "2026-12-26T01:17:18.159701+00:00",
+  "lastSeen": "2026-12-26T07:23:02.883214+00:00",
   "lastSnapshot": {
-   "growthPct": null,
-   "mcap": 142187.983,
-   "ts": "2026-12-26T01:17:18.159701+00:00",
-   "volume": 445711.366235032
+   "growthPct": 10.2,
+   "mcap": 115101.104,
+   "ts": "2026-12-26T07:23:02.883214+00:00",
+   "volume": 527981.69433483
   },
-  "positiveStreak": 0,
+  "positiveStreak": 1,
   "symbol": "FUKU"
  },
  "0x6da6aad879fbbebb1ae83e26270acb3e129cbec1": {
