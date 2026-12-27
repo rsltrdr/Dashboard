@@ -4767,16 +4767,21 @@
     "basis": "buyers24h",
     "ts": "2026-12-27T18:55:39.545477+00:00",
     "value": 509
+   },
+   {
+    "basis": "buyers24h",
+    "ts": "2026-12-27T22:56:44.623318+00:00",
+    "value": 323
    }
   ],
-  "lastSeen": "2026-12-27T18:55:39.545477+00:00",
+  "lastSeen": "2026-12-27T22:56:44.623318+00:00",
   "lastSnapshot": {
-   "growthPct": 8.8,
-   "mcap": 226983.719672897,
-   "ts": "2026-12-27T18:55:39.545477+00:00",
-   "volume": 591791.098540893
+   "growthPct": -36.5,
+   "mcap": 165543.347649741,
+   "ts": "2026-12-27T22:56:44.623318+00:00",
+   "volume": 392080.109023913
   },
-  "positiveStreak": 2,
+  "positiveStreak": 0,
   "symbol": "CLINK"
  },
  "0x7e2da878217eb995f9e5d36ed32c9cea52442681": {
@@ -12490,6 +12495,24 @@
   "positiveStreak": 0,
   "symbol": "Pokecity"
  },
+ "4xiJeoxuZxuHURTLWfWtvbNdbhz1kEAPjPh7s7Zcpump": {
+  "history": [
+   {
+    "basis": "buyers24h",
+    "ts": "2026-12-27T22:56:44.623318+00:00",
+    "value": 2807
+   }
+  ],
+  "lastSeen": "2026-12-27T22:56:44.623318+00:00",
+  "lastSnapshot": {
+   "growthPct": null,
+   "mcap": 315281.982293638,
+   "ts": "2026-12-27T22:56:44.623318+00:00",
+   "volume": 762460.365096835
+  },
+  "positiveStreak": 0,
+  "symbol": "Snape"
+ },
  "4yxnt3xAdyBFFbzMWJy9sjGEoiBNkjwdSQZ8ZyULpump": {
   "history": [
    {
@@ -19259,16 +19282,21 @@
     "basis": "buyers24h",
     "ts": "2026-12-27T18:55:39.545477+00:00",
     "value": 3750
+   },
+   {
+    "basis": "buyers24h",
+    "ts": "2026-12-27T22:56:44.623318+00:00",
+    "value": 4444
    }
   ],
-  "lastSeen": "2026-12-27T18:55:39.545477+00:00",
+  "lastSeen": "2026-12-27T22:56:44.623318+00:00",
   "lastSnapshot": {
-   "growthPct": 23.8,
-   "mcap": 88312.5017661954,
-   "ts": "2026-12-27T18:55:39.545477+00:00",
-   "volume": 744707.916480669
+   "growthPct": 18.5,
+   "mcap": 169090.592482912,
+   "ts": "2026-12-27T22:56:44.623318+00:00",
+   "volume": 1002464.77911182
   },
-  "positiveStreak": 1,
+  "positiveStreak": 2,
   "symbol": "TESTNET"
  },
  "DTSkmo3sCCKLCh91dJLiWCpwcKtK3yDBZMqZGSV1pump": {
@@ -21476,24 +21504,6 @@
   },
   "positiveStreak": 1,
   "symbol": "PURRSWORD"
- },
- "GgsSaetRZNCuP9HEWjbojtVWByRWFxpr93S1wtGFpump": {
-  "history": [
-   {
-    "basis": "buyers24h",
-    "ts": "2026-09-26T12:34:25.842209+00:00",
-    "value": 11352
-   }
-  ],
-  "lastSeen": "2026-09-26T12:34:25.842209+00:00",
-  "lastSnapshot": {
-   "growthPct": null,
-   "mcap": 573446.414974428,
-   "ts": "2026-09-26T12:34:25.842209+00:00",
-   "volume": 4869373.78052928
-  },
-  "positiveStreak": 0,
-  "symbol": "BLUEPRINT"
  },
  "GjrhXcr8YzUZBbu5rifdqM5CPBS4LFJveq3ZiY2u3g5G": {
   "history": [
