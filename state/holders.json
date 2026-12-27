@@ -4762,16 +4762,21 @@
     "basis": "buyers24h",
     "ts": "2026-12-27T13:32:50.108698+00:00",
     "value": 468
+   },
+   {
+    "basis": "buyers24h",
+    "ts": "2026-12-27T18:55:39.545477+00:00",
+    "value": 509
    }
   ],
-  "lastSeen": "2026-12-27T13:32:50.108698+00:00",
+  "lastSeen": "2026-12-27T18:55:39.545477+00:00",
   "lastSnapshot": {
-   "growthPct": 11.4,
-   "mcap": 199539.177208729,
-   "ts": "2026-12-27T13:32:50.108698+00:00",
-   "volume": 519881.204617444
+   "growthPct": 8.8,
+   "mcap": 226983.719672897,
+   "ts": "2026-12-27T18:55:39.545477+00:00",
+   "volume": 591791.098540893
   },
-  "positiveStreak": 1,
+  "positiveStreak": 2,
   "symbol": "CLINK"
  },
  "0x7e2da878217eb995f9e5d36ed32c9cea52442681": {
@@ -9609,29 +9614,6 @@
   },
   "positiveStreak": 0,
   "symbol": "SODI"
- },
- "0xed241e17deeea3b90485cbb4e0c3053c95b82f3f": {
-  "history": [
-   {
-    "basis": "buyers24h",
-    "ts": "2026-09-26T10:29:24.557355+00:00",
-    "value": 62
-   },
-   {
-    "basis": "buyers24h",
-    "ts": "2026-09-26T11:28:52.485042+00:00",
-    "value": 66
-   }
-  ],
-  "lastSeen": "2026-09-26T11:28:52.485042+00:00",
-  "lastSnapshot": {
-   "growthPct": 6.5,
-   "mcap": 27637.39515,
-   "ts": "2026-09-26T11:28:52.485042+00:00",
-   "volume": 15742.7920142464
-  },
-  "positiveStreak": 1,
-  "symbol": "DBINU"
  },
  "0xedb51558887cc193be97c3163d47306e38966435": {
   "history": [
@@ -14536,6 +14518,24 @@
   "positiveStreak": 0,
   "symbol": "Singularity"
  },
+ "7SqL35iVZWKK2kKQBMAZXekUYTFG59Wjz9gvUcQpump": {
+  "history": [
+   {
+    "basis": "buyers24h",
+    "ts": "2026-12-27T18:55:39.545477+00:00",
+    "value": 3234
+   }
+  ],
+  "lastSeen": "2026-12-27T18:55:39.545477+00:00",
+  "lastSnapshot": {
+   "growthPct": null,
+   "mcap": 64151.0659761129,
+   "ts": "2026-12-27T18:55:39.545477+00:00",
+   "volume": 641195.377863016
+  },
+  "positiveStreak": 0,
+  "symbol": "3DDAMIEN"
+ },
  "7TQR99HRSvHBV5eqW57AMFjmtEch28bxuzuKAcasQo5c": {
   "history": [
    {
@@ -19254,16 +19254,21 @@
     "basis": "buyers24h",
     "ts": "2026-12-27T13:32:50.108698+00:00",
     "value": 3028
+   },
+   {
+    "basis": "buyers24h",
+    "ts": "2026-12-27T18:55:39.545477+00:00",
+    "value": 3750
    }
   ],
-  "lastSeen": "2026-12-27T13:32:50.108698+00:00",
+  "lastSeen": "2026-12-27T18:55:39.545477+00:00",
   "lastSnapshot": {
-   "growthPct": null,
-   "mcap": 84958.4419178678,
-   "ts": "2026-12-27T13:32:50.108698+00:00",
-   "volume": 564880.072084118
+   "growthPct": 23.8,
+   "mcap": 88312.5017661954,
+   "ts": "2026-12-27T18:55:39.545477+00:00",
+   "volume": 744707.916480669
   },
-  "positiveStreak": 0,
+  "positiveStreak": 1,
   "symbol": "TESTNET"
  },
  "DTSkmo3sCCKLCh91dJLiWCpwcKtK3yDBZMqZGSV1pump": {
@@ -20616,14 +20621,19 @@
     "basis": "buyers24h",
     "ts": "2026-12-27T13:32:50.108698+00:00",
     "value": 1279
+   },
+   {
+    "basis": "buyers24h",
+    "ts": "2026-12-27T18:55:39.545477+00:00",
+    "value": 1239
    }
   ],
-  "lastSeen": "2026-12-27T13:32:50.108698+00:00",
+  "lastSeen": "2026-12-27T18:55:39.545477+00:00",
   "lastSnapshot": {
-   "growthPct": -26.1,
-   "mcap": 178582.779559798,
-   "ts": "2026-12-27T13:32:50.108698+00:00",
-   "volume": 314262.41155247
+   "growthPct": -3.1,
+   "mcap": 115448.554437354,
+   "ts": "2026-12-27T18:55:39.545477+00:00",
+   "volume": 311020.528835854
   },
   "positiveStreak": 0,
   "symbol": "JELLYT"
@@ -22749,16 +22759,21 @@
     "basis": "buyers24h",
     "ts": "2026-12-27T13:32:50.108698+00:00",
     "value": 9555
+   },
+   {
+    "basis": "buyers24h",
+    "ts": "2026-12-27T18:55:39.545477+00:00",
+    "value": 13575
    }
   ],
-  "lastSeen": "2026-12-27T13:32:50.108698+00:00",
+  "lastSeen": "2026-12-27T18:55:39.545477+00:00",
   "lastSnapshot": {
-   "growthPct": null,
-   "mcap": 381153.735552103,
-   "ts": "2026-12-27T13:32:50.108698+00:00",
-   "volume": 1886989.07559071
+   "growthPct": 42.1,
+   "mcap": 407397.146971038,
+   "ts": "2026-12-27T18:55:39.545477+00:00",
+   "volume": 3300217.91804047
   },
-  "positiveStreak": 0,
+  "positiveStreak": 1,
   "symbol": "Hedwig"
  },
  "HuY8cSA6utZPU3LobnnbHyJFqcRSQpB5nJVoYTyRpump": {
