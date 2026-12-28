@@ -17,44 +17,6 @@
   "positiveStreak": 0,
   "symbol": "BITS"
  },
- "0x006d2d9e65f847e8b5f5053c9eb3a7824ec7dfa3": {
-  "history": [
-   {
-    "basis": "buyers24h",
-    "ts": "2026-09-26T11:28:52.485042+00:00",
-    "value": 1626
-   },
-   {
-    "basis": "buyers24h",
-    "ts": "2026-09-26T12:34:25.842209+00:00",
-    "value": 1694
-   },
-   {
-    "basis": "buyers24h",
-    "ts": "2026-09-26T13:28:14.295257+00:00",
-    "value": 1738
-   },
-   {
-    "basis": "buyers24h",
-    "ts": "2026-09-26T14:29:39.525458+00:00",
-    "value": 1775
-   },
-   {
-    "basis": "buyers24h",
-    "ts": "2026-09-26T15:29:43.152768+00:00",
-    "value": 1788
-   }
-  ],
-  "lastSeen": "2026-09-26T15:29:43.152768+00:00",
-  "lastSnapshot": {
-   "growthPct": 0.7,
-   "mcap": 230232.5722,
-   "ts": "2026-09-26T15:29:43.152768+00:00",
-   "volume": 1821303.70460368
-  },
-  "positiveStreak": 4,
-  "symbol": "XGAS.DEV"
- },
  "0x00ac95fba7e257f56c8b1ad6d7a8e741a537daa1": {
   "history": [
    {
@@ -4708,14 +4670,19 @@
     "basis": "buyers24h",
     "ts": "2026-12-28T11:47:04.037072+00:00",
     "value": 197
+   },
+   {
+    "basis": "buyers24h",
+    "ts": "2026-12-28T22:37:57.892891+00:00",
+    "value": 161
    }
   ],
-  "lastSeen": "2026-12-28T11:47:04.037072+00:00",
+  "lastSeen": "2026-12-28T22:37:57.892891+00:00",
   "lastSnapshot": {
-   "growthPct": -16.9,
-   "mcap": 181243.49336381,
-   "ts": "2026-12-28T11:47:04.037072+00:00",
-   "volume": 213124.278438342
+   "growthPct": -18.3,
+   "mcap": 170045.424302842,
+   "ts": "2026-12-28T22:37:57.892891+00:00",
+   "volume": 151704.415662397
   },
   "positiveStreak": 0,
   "symbol": "CLINK"
@@ -5082,6 +5049,24 @@
   },
   "positiveStreak": 0,
   "symbol": "POPMARTB"
+ },
+ "0x8accf7fc603585775b6703be1077ccdc8aa645a9": {
+  "history": [
+   {
+    "basis": "buyers24h",
+    "ts": "2026-12-28T22:37:57.892891+00:00",
+    "value": 541
+   }
+  ],
+  "lastSeen": "2026-12-28T22:37:57.892891+00:00",
+  "lastSnapshot": {
+   "growthPct": null,
+   "mcap": 44863.90639,
+   "ts": "2026-12-28T22:37:57.892891+00:00",
+   "volume": 173907.361376564
+  },
+  "positiveStreak": 0,
+  "symbol": "HEYROBIN"
  },
  "0x8ca9a0d4a11bb7e67ab3c90052399d71e8483977": {
   "history": [
