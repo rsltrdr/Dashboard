@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-28T22:37:57.892891+00:00",
- "usdToEur": 0.9364,
+ "generatedAt": "2026-12-29T04:41:17.296118+00:00",
+ "usdToEur": 0.9367,
  "usdToEurLive": true,
  "venue": "FOMO app",
  "networksScanned": [
@@ -34,16 +34,16 @@
   "maxVolumePerBuyerUsd": 2000
  },
  "counts": {
-  "discovered": 512,
-  "passedScreen": 2,
-  "shortlisted": 2,
-  "returned": 1
+  "discovered": 544,
+  "passedScreen": 4,
+  "shortlisted": 4,
+  "returned": 3
  },
  "rejectedBy": {
-  "liquidity too thin to exit": 36,
-  "market cap outside band": 423,
-  "outside the 6-72h window": 49,
-  "volume implausibly high against cap": 2
+  "market cap outside band": 428,
+  "liquidity too thin to exit": 44,
+  "volume implausibly high against cap": 6,
+  "outside the 6-72h window": 62
  },
  "candidates": [
   {
@@ -52,17 +52,104 @@
    "name": "Heyrobin AI",
    "network": "robinhood",
    "chain": "Robinhood Chain",
-   "mcapUsd": 44863.90639,
-   "liquidityUsd": 15330.1475,
-   "volume24hUsd": 173907.361376564,
-   "buys": 1597,
-   "sells": 1326,
-   "buyers24h": 541,
+   "mcapUsd": 68980.46766,
+   "liquidityUsd": 19291.9692,
+   "volume24hUsd": 189463.004594104,
+   "buys": 1754,
+   "sells": 1435,
+   "buyers24h": 570,
    "createdAt": "2026-12-28T15:06:15+00:00",
-   "ageHours": 7.63,
+   "ageHours": 13.7,
    "poolAddress": "0x062d410ae3a110cf61bc0d04583e1f400a26ca34beb6a6ecaf4a6a1480ff564b",
-   "volumePerBuyerUsd": 321.46,
-   "volMcapRatio": 3.88,
+   "volumePerBuyerUsd": 332.39,
+   "volMcapRatio": 2.75,
+   "holderCount": null,
+   "growthPct": 5.4,
+   "growthBasis": "buyers24h",
+   "growthStatus": "measured",
+   "growthBefore": 541,
+   "growthBeforeAt": "2026-12-28T22:37:57.892891+00:00",
+   "mcapChangePct": 53.8,
+   "volumeChangePct": 8.9,
+   "moves": [
+    "market cap +54%"
+   ],
+   "isMover": true,
+   "positiveStreak": 1,
+   "growthConfirmed": false,
+   "holderGrowthPct": 5.4,
+   "holderGrowthStatus": "measured",
+   "coingecko": null,
+   "mcapEur": 64614,
+   "liquidityEur": 18071,
+   "volume24hEur": 177469,
+   "dexscreener": "https://dexscreener.com/robinhood/0x8accf7fc603585775b6703be1077ccdc8aa645a9"
+  },
+  {
+   "address": "0x7dc7aa238e7c7dbb160f5665e33c909accca1b0d",
+   "symbol": "CLINK",
+   "name": "Clink",
+   "network": "eth",
+   "chain": "Ethereum",
+   "mcapUsd": 148563.965681301,
+   "liquidityUsd": 40752.8305,
+   "volume24hUsd": 153332.009449167,
+   "buys": 484,
+   "sells": 349,
+   "buyers24h": 163,
+   "createdAt": "2026-12-26T20:22:35+00:00",
+   "ageHours": 56.35,
+   "poolAddress": "0x4ab12a1f74001fdf95930b6a3d48139606487e143778c6686eae3e42609c5181",
+   "volumePerBuyerUsd": 940.69,
+   "volMcapRatio": 1.03,
+   "holderCount": null,
+   "growthPct": 1.2,
+   "growthBasis": "buyers24h",
+   "growthStatus": "measured",
+   "growthBefore": 161,
+   "growthBeforeAt": "2026-12-28T22:37:57.892891+00:00",
+   "mcapChangePct": -12.6,
+   "volumeChangePct": 1.1,
+   "moves": [],
+   "isMover": false,
+   "positiveStreak": 1,
+   "growthConfirmed": false,
+   "holderGrowthPct": 1.2,
+   "holderGrowthStatus": "measured",
+   "coingecko": {
+    "id": "clink",
+    "categories": [
+     "Ethereum Ecosystem"
+    ],
+    "marketCapRank": null,
+    "priceChange24h": null,
+    "priceChange7d": null,
+    "athChangePct": -38.73104,
+    "twitterFollowers": null,
+    "url": "https://www.coingecko.com/en/coins/clink"
+   },
+   "mcapEur": 139159,
+   "liquidityEur": 38173,
+   "volume24hEur": 143625,
+   "dexscreener": "https://dexscreener.com/eth/0x7dc7aa238e7c7dbb160f5665e33c909accca1b0d"
+  },
+  {
+   "address": "0x6c236a264f070a584525f60b243b96e490083ce6",
+   "symbol": "UMDDC",
+   "name": "UnicornMagicDogDogCoin!",
+   "network": "eth",
+   "chain": "Ethereum",
+   "mcapUsd": 53822.73991,
+   "liquidityUsd": 16049.5115,
+   "volume24hUsd": 278120.45575836,
+   "buys": 1181,
+   "sells": 853,
+   "buyers24h": 422,
+   "createdAt": "2026-12-28T14:52:35+00:00",
+   "ageHours": 13.86,
+   "poolAddress": "0x5cc777287c6418b34b546bdc8d91e5a84c917bdc",
+   "volumePerBuyerUsd": 659.05,
+   "volMcapRatio": 5.17,
    "holderCount": null,
    "growthPct": null,
    "growthBasis": "buyers24h",
@@ -74,13 +161,29 @@
    "holderGrowthPct": null,
    "holderGrowthStatus": "first sighting",
    "coingecko": null,
-   "mcapEur": 42012,
-   "liquidityEur": 14356,
-   "volume24hEur": 162853,
+   "mcapEur": 50416,
+   "liquidityEur": 15034,
+   "volume24hEur": 260514,
+   "dexscreener": "https://dexscreener.com/eth/0x6c236a264f070a584525f60b243b96e490083ce6"
+  }
+ ],
+ "movers": [
+  {
+   "symbol": "HEYROBIN",
+   "chain": "Robinhood Chain",
+   "address": "0x8accf7fc603585775b6703be1077ccdc8aa645a9",
+   "moves": [
+    "market cap +54%"
+   ],
+   "mcapEur": 64614,
+   "volMcapRatio": 2.75,
+   "growthPct": 5.4,
+   "ageHours": 13.7,
+   "mcapChangePct": 53.8,
+   "volumeChangePct": 8.9,
    "dexscreener": "https://dexscreener.com/robinhood/0x8accf7fc603585775b6703be1077ccdc8aa645a9"
   }
  ],
- "movers": [],
  "moveThresholds": {
   "mcapPct": 25.0,
   "volumePct": 60.0,
@@ -89,18 +192,18 @@
  "distribution": [
   {
    "market": "VVV",
-   "price": 36.425,
-   "change24hPct": 12.47,
-   "dayVolumeUsd": 50355224,
-   "openInterest": 2210053.32,
+   "price": 37.861,
+   "change24hPct": 15.84,
+   "dayVolumeUsd": 55940840,
+   "openInterest": 2200355.5,
    "fundingRate": 1.25e-05,
    "signals": [
     "open interest holding",
     "ran up 24h",
     "longs paying funding"
    ],
-   "volumeChangePct": 157.24,
-   "oiChangePct": 5.41,
+   "volumeChangePct": 11.09,
+   "oiChangePct": -0.44,
    "signalCount": 3,
    "observations": 13
   }
@@ -126,10 +229,6 @@
   {
    "stage": "networks",
    "message": "resolved Robinhood Chain -> robinhood (Robinhood)"
-  },
-  {
-   "stage": "discover:solana:trending_pools:p1",
-   "message": "HTTP 429 for https://api.geckoterminal.com/api/v2/networks/solana/trending_pools"
   }
  ]
 }
