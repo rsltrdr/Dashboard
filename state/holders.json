@@ -9422,79 +9422,6 @@
   "positiveStreak": 1,
   "symbol": "PIKA"
  },
- "0xe8729dc9dca85167e06b7e9c66a58b22457c5f30": {
-  "history": [
-   {
-    "basis": "buyers24h",
-    "ts": "2026-09-26T11:28:52.485042+00:00",
-    "value": 1042
-   },
-   {
-    "basis": "buyers24h",
-    "ts": "2026-09-26T13:28:14.295257+00:00",
-    "value": 1060
-   },
-   {
-    "basis": "buyers24h",
-    "ts": "2026-09-26T14:29:39.525458+00:00",
-    "value": 1064
-   },
-   {
-    "basis": "buyers24h",
-    "ts": "2026-09-26T16:30:37.415316+00:00",
-    "value": 524
-   },
-   {
-    "basis": "buyers24h",
-    "ts": "2026-09-26T17:29:28.497486+00:00",
-    "value": 473
-   },
-   {
-    "basis": "buyers24h",
-    "ts": "2026-09-26T20:29:15.662250+00:00",
-    "value": 464
-   },
-   {
-    "basis": "buyers24h",
-    "ts": "2026-09-26T21:29:14.740580+00:00",
-    "value": 456
-   },
-   {
-    "basis": "buyers24h",
-    "ts": "2026-09-26T22:29:20.718598+00:00",
-    "value": 420
-   },
-   {
-    "basis": "buyers24h",
-    "ts": "2026-09-27T00:39:13.657065+00:00",
-    "value": 397
-   },
-   {
-    "basis": "buyers24h",
-    "ts": "2026-09-27T01:29:40.968612+00:00",
-    "value": 385
-   },
-   {
-    "basis": "buyers24h",
-    "ts": "2026-09-27T02:31:04.790019+00:00",
-    "value": 379
-   },
-   {
-    "basis": "buyers24h",
-    "ts": "2026-09-27T05:29:36.289535+00:00",
-    "value": 354
-   }
-  ],
-  "lastSeen": "2026-09-27T05:29:36.289535+00:00",
-  "lastSnapshot": {
-   "growthPct": -6.6,
-   "mcap": 744313.303904243,
-   "ts": "2026-09-27T05:29:36.289535+00:00",
-   "volume": 375556.041036005
-  },
-  "positiveStreak": 0,
-  "symbol": "AEVA"
- },
  "0xe9320db4ddfc689470d09c768a4cb9b05cf97777": {
   "history": [
    {
@@ -22927,16 +22854,21 @@
     "basis": "buyers24h",
     "ts": "2026-12-29T13:39:28.794969+00:00",
     "value": 543
+   },
+   {
+    "basis": "buyers24h",
+    "ts": "2026-12-29T21:17:07.546386+00:00",
+    "value": 1036
    }
   ],
-  "lastSeen": "2026-12-29T13:39:28.794969+00:00",
+  "lastSeen": "2026-12-29T21:17:07.546386+00:00",
   "lastSnapshot": {
-   "growthPct": null,
-   "mcap": 73711.9419025019,
-   "ts": "2026-12-29T13:39:28.794969+00:00",
-   "volume": 152635.973541816
+   "growthPct": 90.8,
+   "mcap": 95379.1988057809,
+   "ts": "2026-12-29T21:17:07.546386+00:00",
+   "volume": 271900.845381081
   },
-  "positiveStreak": 0,
+  "positiveStreak": 1,
   "symbol": "BLOOD"
  },
  "ToMBSVhfkq7xnkJRN4TfvHPBziq45AXizTwjxBcpump": {
@@ -23206,6 +23138,24 @@
   },
   "positiveStreak": 0,
   "symbol": "CLANKER"
+ },
+ "kwD1EmJwCxw7McLoQ3ayQh4zjBHZzXBqULGQGtJpump": {
+  "history": [
+   {
+    "basis": "buyers24h",
+    "ts": "2026-12-29T21:17:07.546386+00:00",
+    "value": 25704
+   }
+  ],
+  "lastSeen": "2026-12-29T21:17:07.546386+00:00",
+  "lastSnapshot": {
+   "growthPct": null,
+   "mcap": 438763.092912504,
+   "ts": "2026-12-29T21:17:07.546386+00:00",
+   "volume": 1020691.0428224
+  },
+  "positiveStreak": 0,
+  "symbol": "HOGWARTS"
  },
  "pwfAeX3kpWpkuumA6iodJxtVcGAen6BkRPToR2VqLp9": {
   "history": [
