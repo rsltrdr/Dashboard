@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-30T17:44:06.010790+00:00",
- "usdToEur": 0.9427,
+ "generatedAt": "2026-12-30T23:43:27.039704+00:00",
+ "usdToEur": 0.9428,
  "usdToEurLive": true,
  "venue": "FOMO app",
  "networksScanned": [
@@ -34,99 +34,18 @@
   "maxVolumePerBuyerUsd": 2000
  },
  "counts": {
-  "discovered": 554,
-  "passedScreen": 3,
-  "shortlisted": 3,
-  "returned": 2
+  "discovered": 537,
+  "passedScreen": 1,
+  "shortlisted": 1,
+  "returned": 0
  },
  "rejectedBy": {
-  "market cap outside band": 465,
-  "liquidity too thin to exit": 24,
-  "volume implausibly high against cap": 8,
-  "outside the 6-72h window": 54
+  "market cap outside band": 445,
+  "liquidity too thin to exit": 29,
+  "volume implausibly high against cap": 11,
+  "outside the 6-72h window": 51
  },
- "candidates": [
-  {
-   "address": "6ztN42qMWvG2mPs3mgYY8RTBKGUgLkMbSzWnuPeApump",
-   "symbol": "VERITY",
-   "name": "Verity",
-   "network": "solana",
-   "chain": "Solana",
-   "mcapUsd": 76475.66291,
-   "liquidityUsd": 17807.7666,
-   "volume24hUsd": 638074.166063315,
-   "buys": 15521,
-   "sells": 13092,
-   "buyers24h": 2588,
-   "createdAt": "2026-12-30T09:08:41+00:00",
-   "ageHours": 8.61,
-   "poolAddress": "9L4X59rnhRDaB7EE75M62hChd8GDPqF2NVGGjQF2spY9",
-   "volumePerBuyerUsd": 246.55,
-   "volMcapRatio": 8.34,
-   "holderCount": null,
-   "growthPct": null,
-   "growthBasis": "buyers24h",
-   "growthStatus": "first sighting",
-   "moves": [],
-   "isMover": false,
-   "positiveStreak": 0,
-   "growthConfirmed": false,
-   "holderGrowthPct": null,
-   "holderGrowthStatus": "first sighting",
-   "coingecko": null,
-   "mcapEur": 72094,
-   "liquidityEur": 16787,
-   "volume24hEur": 601514,
-   "dexscreener": "https://dexscreener.com/solana/6ztN42qMWvG2mPs3mgYY8RTBKGUgLkMbSzWnuPeApump"
-  },
-  {
-   "address": "5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump",
-   "symbol": "PCT",
-   "name": "PCT",
-   "network": "solana",
-   "chain": "Solana",
-   "mcapUsd": 194253.794954504,
-   "liquidityUsd": 36236.9178,
-   "volume24hUsd": 502919.213804502,
-   "buys": 7845,
-   "sells": 6507,
-   "buyers24h": 1530,
-   "createdAt": "2026-12-28T01:08:26+00:00",
-   "ageHours": 64.61,
-   "poolAddress": "GT1cci1w3HEAFriVJEQcDdaS4hckc5VZcBKZAtqkCdfp",
-   "volumePerBuyerUsd": 328.71,
-   "volMcapRatio": 2.59,
-   "holderCount": null,
-   "growthPct": null,
-   "growthBasis": "buyers24h",
-   "growthStatus": "first sighting",
-   "moves": [],
-   "isMover": false,
-   "positiveStreak": 0,
-   "growthConfirmed": false,
-   "holderGrowthPct": null,
-   "holderGrowthStatus": "first sighting",
-   "coingecko": {
-    "id": "pct",
-    "categories": [
-     "Artificial Intelligence (AI)",
-     "Solana Ecosystem",
-     "Telegram Apps",
-     "AI Agents"
-    ],
-    "marketCapRank": 4411,
-    "priceChange24h": -36.83432,
-    "priceChange7d": null,
-    "athChangePct": -71.52101,
-    "twitterFollowers": null,
-    "url": "https://www.coingecko.com/en/coins/pct"
-   },
-   "mcapEur": 183124,
-   "liquidityEur": 34161,
-   "volume24hEur": 474103,
-   "dexscreener": "https://dexscreener.com/solana/5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump"
-  }
- ],
+ "candidates": [],
  "movers": [],
  "moveThresholds": {
   "mcapPct": 25.0,
@@ -136,18 +55,86 @@
  "distribution": [
   {
    "market": "STRK",
-   "price": 0.07104,
-   "change24hPct": 17.81,
-   "dayVolumeUsd": 32209324,
-   "openInterest": 336381505.2,
+   "price": 0.0733,
+   "change24hPct": 25.02,
+   "dayVolumeUsd": 36875506,
+   "openInterest": 338283611.8,
    "fundingRate": 1.25e-05,
    "signals": [
     "open interest holding",
     "ran up 24h",
     "longs paying funding"
    ],
-   "volumeChangePct": 25.85,
-   "oiChangePct": 5.71,
+   "volumeChangePct": 14.49,
+   "oiChangePct": 0.57,
+   "signalCount": 3,
+   "observations": 13
+  },
+  {
+   "market": "BANANA",
+   "price": 4.0519,
+   "change24hPct": 20.77,
+   "dayVolumeUsd": 12246364,
+   "openInterest": 306829.2,
+   "fundingRate": -0.0003636849,
+   "signals": [
+    "open interest holding",
+    "price rolling over",
+    "ran up 24h"
+   ],
+   "volumeChangePct": 0.81,
+   "oiChangePct": 3.18,
+   "signalCount": 3,
+   "observations": 3
+  },
+  {
+   "market": "ZEC",
+   "price": 977.33,
+   "change24hPct": 12.95,
+   "dayVolumeUsd": 530566608,
+   "openInterest": 394847.84,
+   "fundingRate": 1.25e-05,
+   "signals": [
+    "open interest holding",
+    "ran up 24h",
+    "longs paying funding"
+   ],
+   "volumeChangePct": 7.53,
+   "oiChangePct": -0.29,
+   "signalCount": 3,
+   "observations": 13
+  },
+  {
+   "market": "NEAR",
+   "price": 2.56782,
+   "change24hPct": 12.52,
+   "dayVolumeUsd": 99561352,
+   "openInterest": 43228225.4,
+   "fundingRate": 1.25e-05,
+   "signals": [
+    "open interest holding",
+    "ran up 24h",
+    "longs paying funding"
+   ],
+   "volumeChangePct": 24.16,
+   "oiChangePct": 10.63,
+   "signalCount": 3,
+   "observations": 13
+  },
+  {
+   "market": "ENA",
+   "price": 0.12915,
+   "change24hPct": 10.58,
+   "dayVolumeUsd": 8677355,
+   "openInterest": 345574308.0,
+   "fundingRate": 1.25e-05,
+   "signals": [
+    "open interest holding",
+    "ran up 24h",
+    "longs paying funding"
+   ],
+   "volumeChangePct": -0.93,
+   "oiChangePct": 3.84,
    "signalCount": 3,
    "observations": 13
   }
@@ -173,10 +160,6 @@
   {
    "stage": "networks",
    "message": "resolved Robinhood Chain -> robinhood (Robinhood)"
-  },
-  {
-   "stage": "discover:solana:new_pools:p3",
-   "message": "HTTP 429 for https://api.geckoterminal.com/api/v2/networks/solana/new_pools"
   }
  ]
 }
