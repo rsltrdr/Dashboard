@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T21:17:07.546386+00:00",
+ "generatedAt": "2026-12-30T01:56:08.204663+00:00",
  "usdToEur": 0.9403,
  "usdToEurLive": true,
  "venue": "FOMO app",
@@ -34,122 +34,85 @@
   "maxVolumePerBuyerUsd": 2000
  },
  "counts": {
-  "discovered": 539,
-  "passedScreen": 2,
-  "shortlisted": 2,
-  "returned": 2
+  "discovered": 564,
+  "passedScreen": 1,
+  "shortlisted": 1,
+  "returned": 1
  },
  "rejectedBy": {
-  "market cap outside band": 426,
-  "liquidity too thin to exit": 39,
-  "outside the 6-72h window": 65,
-  "volume implausibly high against cap": 7
+  "market cap outside band": 446,
+  "liquidity too thin to exit": 42,
+  "volume implausibly high against cap": 10,
+  "outside the 6-72h window": 65
  },
  "candidates": [
   {
-   "address": "SNKYX2Lf3g146FMDXri48Cqi9cWi3SStbno74Ndpump",
-   "symbol": "BLOOD",
-   "name": "Blood Client",
+   "address": "2egvfkeDNvEShcRkRCyWitcm7eR5pRxJaarHyyXRperc",
+   "symbol": "PERC",
+   "name": "PERC",
    "network": "solana",
    "chain": "Solana",
-   "mcapUsd": 95379.1988057809,
-   "liquidityUsd": 20572.142,
-   "volume24hUsd": 271900.845381081,
-   "buys": 4386,
-   "sells": 3684,
-   "buyers24h": 1036,
-   "createdAt": "2026-12-28T02:16:50+00:00",
-   "ageHours": 43.03,
-   "poolAddress": "7xH9W2u7EJdvoDxmheTrCL46TMByQAVMNXrAEUy77Bbi",
-   "volumePerBuyerUsd": 262.45,
-   "volMcapRatio": 2.85,
+   "mcapUsd": 110157.060311844,
+   "liquidityUsd": 24635.0236,
+   "volume24hUsd": 179311.97835799,
+   "buys": 1911,
+   "sells": 1514,
+   "buyers24h": 694,
+   "createdAt": "2026-12-27T17:06:34+00:00",
+   "ageHours": 56.85,
+   "poolAddress": "53croVXNrGUCW9JpnMPHnrREHr5eCsduJShM7U7m7FZv",
+   "volumePerBuyerUsd": 258.37,
+   "volMcapRatio": 1.63,
    "holderCount": null,
-   "growthPct": 90.8,
+   "growthPct": -15.6,
    "growthBasis": "buyers24h",
    "growthStatus": "measured",
-   "growthBefore": 543,
-   "growthBeforeAt": "2026-12-29T13:39:28.794969+00:00",
-   "mcapChangePct": 29.4,
-   "volumeChangePct": 78.1,
+   "growthBefore": 822,
+   "growthBeforeAt": "2026-12-29T04:41:17.296118+00:00",
+   "mcapChangePct": 44.5,
+   "volumeChangePct": -11.2,
    "moves": [
-    "market cap +29%",
-    "volume +78%"
+    "market cap +44%"
    ],
    "isMover": true,
-   "positiveStreak": 1,
-   "growthConfirmed": false,
-   "holderGrowthPct": 90.8,
-   "holderGrowthStatus": "measured",
-   "coingecko": {
-    "id": "blood-client",
-    "categories": [
-     "Solana Ecosystem",
-     "Meme",
-     "Solana Meme",
-     "Pump.fun Ecosystem"
-    ],
-    "marketCapRank": 5445,
-    "priceChange24h": null,
-    "priceChange7d": null,
-    "athChangePct": -39.8463,
-    "twitterFollowers": null,
-    "url": "https://www.coingecko.com/en/coins/blood-client"
-   },
-   "mcapEur": 89685,
-   "liquidityEur": 19344,
-   "volume24hEur": 255669,
-   "dexscreener": "https://dexscreener.com/solana/SNKYX2Lf3g146FMDXri48Cqi9cWi3SStbno74Ndpump"
-  },
-  {
-   "address": "kwD1EmJwCxw7McLoQ3ayQh4zjBHZzXBqULGQGtJpump",
-   "symbol": "HOGWARTS",
-   "name": "Hogwarts",
-   "network": "solana",
-   "chain": "Solana",
-   "mcapUsd": 438763.092912504,
-   "liquidityUsd": 94139.0973,
-   "volume24hUsd": 1020691.0428224,
-   "buys": 70126,
-   "sells": 43213,
-   "buyers24h": 25704,
-   "createdAt": "2026-12-28T02:57:09+00:00",
-   "ageHours": 42.35,
-   "poolAddress": "CfunZa8LNqcCNqjm3xJKqmQiQ9qBujwGV3JgWt4wmYLe",
-   "volumePerBuyerUsd": 39.71,
-   "volMcapRatio": 2.33,
-   "holderCount": null,
-   "growthPct": null,
-   "growthBasis": "buyers24h",
-   "growthStatus": "first sighting",
-   "moves": [],
-   "isMover": false,
    "positiveStreak": 0,
    "growthConfirmed": false,
-   "holderGrowthPct": null,
-   "holderGrowthStatus": "first sighting",
-   "coingecko": null,
-   "mcapEur": 412570,
-   "liquidityEur": 88519,
-   "volume24hEur": 959758,
-   "dexscreener": "https://dexscreener.com/solana/kwD1EmJwCxw7McLoQ3ayQh4zjBHZzXBqULGQGtJpump"
+   "holderGrowthPct": -15.6,
+   "holderGrowthStatus": "measured",
+   "coingecko": {
+    "id": "perc",
+    "categories": [
+     "Solana Ecosystem",
+     "Launchpad"
+    ],
+    "marketCapRank": 5239,
+    "priceChange24h": 34.08421,
+    "priceChange7d": null,
+    "athChangePct": -28.70738,
+    "twitterFollowers": null,
+    "url": "https://www.coingecko.com/en/coins/perc"
+   },
+   "mcapEur": 103578,
+   "liquidityEur": 23164,
+   "volume24hEur": 168602,
+   "dexscreener": "https://dexscreener.com/solana/2egvfkeDNvEShcRkRCyWitcm7eR5pRxJaarHyyXRperc"
   }
  ],
  "movers": [
   {
-   "symbol": "BLOOD",
+   "symbol": "PERC",
    "chain": "Solana",
-   "address": "SNKYX2Lf3g146FMDXri48Cqi9cWi3SStbno74Ndpump",
+   "address": "2egvfkeDNvEShcRkRCyWitcm7eR5pRxJaarHyyXRperc",
    "moves": [
-    "market cap +29%",
-    "volume +78%"
+    "market cap +44%"
    ],
-   "mcapEur": 89685,
-   "volMcapRatio": 2.85,
-   "growthPct": 90.8,
-   "ageHours": 43.03,
-   "mcapChangePct": 29.4,
-   "volumeChangePct": 78.1,
-   "dexscreener": "https://dexscreener.com/solana/SNKYX2Lf3g146FMDXri48Cqi9cWi3SStbno74Ndpump"
+   "mcapEur": 103578,
+   "volMcapRatio": 1.63,
+   "growthPct": -15.6,
+   "ageHours": 56.85,
+   "mcapChangePct": 44.5,
+   "volumeChangePct": -11.2,
+   "dexscreener": "https://dexscreener.com/solana/2egvfkeDNvEShcRkRCyWitcm7eR5pRxJaarHyyXRperc"
   }
  ],
  "moveThresholds": {
