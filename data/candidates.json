@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-31T06:42:43.027869+00:00",
- "usdToEur": 0.9434,
+ "generatedAt": "2026-12-31T15:24:18.123231+00:00",
+ "usdToEur": 0.9448,
  "usdToEurLive": true,
  "venue": "FOMO app",
  "networksScanned": [
@@ -34,35 +34,35 @@
   "maxVolumePerBuyerUsd": 2000
  },
  "counts": {
-  "discovered": 544,
+  "discovered": 537,
   "passedScreen": 2,
   "shortlisted": 2,
   "returned": 1
  },
  "rejectedBy": {
-  "market cap outside band": 437,
+  "market cap outside band": 438,
   "liquidity too thin to exit": 31,
   "volume implausibly high against cap": 7,
-  "outside the 6-72h window": 67
+  "outside the 6-72h window": 59
  },
  "candidates": [
   {
-   "address": "8PJDG7JRrp71FBQbkTujunnZN7Df2jBdNKn6AKmNpump",
-   "symbol": "NEO",
-   "name": "Neo Bank",
+   "address": "A5fudG1urdRBGLit2kVif6iB3f1L25uMfD4Tnphxpump",
+   "symbol": "SPUNK",
+   "name": "SOLPUNK",
    "network": "solana",
    "chain": "Solana",
-   "mcapUsd": 73776.2814562236,
-   "liquidityUsd": 17696.8641,
-   "volume24hUsd": 397231.259166256,
-   "buys": 8596,
-   "sells": 7777,
-   "buyers24h": 1760,
-   "createdAt": "2026-12-30T15:51:45+00:00",
-   "ageHours": 14.86,
-   "poolAddress": "Gg55SNRFrmtSUYfbMASHqwJkB33ZQeJEGqkFpFn99vuj",
-   "volumePerBuyerUsd": 225.7,
-   "volMcapRatio": 5.38,
+   "mcapUsd": 113905.112304976,
+   "liquidityUsd": 21990.0657,
+   "volume24hUsd": 252137.716785342,
+   "buys": 4772,
+   "sells": 3911,
+   "buyers24h": 1110,
+   "createdAt": "2026-12-30T18:20:14+00:00",
+   "ageHours": 21.09,
+   "poolAddress": "4ayj1zjv7RPgcVLDKbEs9WDy94ToXhQ3ew935ffx5Fbu",
+   "volumePerBuyerUsd": 227.15,
+   "volMcapRatio": 2.21,
    "holderCount": null,
    "growthPct": null,
    "growthBasis": "buyers24h",
@@ -74,10 +74,10 @@
    "holderGrowthPct": null,
    "holderGrowthStatus": "first sighting",
    "coingecko": null,
-   "mcapEur": 69604,
-   "liquidityEur": 16696,
-   "volume24hEur": 374766,
-   "dexscreener": "https://dexscreener.com/solana/8PJDG7JRrp71FBQbkTujunnZN7Df2jBdNKn6AKmNpump"
+   "mcapEur": 107618,
+   "liquidityEur": 20776,
+   "volume24hEur": 238220,
+   "dexscreener": "https://dexscreener.com/solana/A5fudG1urdRBGLit2kVif6iB3f1L25uMfD4Tnphxpump"
   }
  ],
  "movers": [],
@@ -88,37 +88,21 @@
  },
  "distribution": [
   {
-   "market": "LIT",
-   "price": 2.5216,
-   "change24hPct": 15.07,
-   "dayVolumeUsd": 29024478,
-   "openInterest": 26638870.0,
+   "market": "STRK",
+   "price": 0.07929,
+   "change24hPct": 11.08,
+   "dayVolumeUsd": 45322036,
+   "openInterest": 311182210.8,
    "fundingRate": 1.25e-05,
    "signals": [
     "open interest holding",
+    "price rolling over",
     "ran up 24h",
     "longs paying funding"
    ],
-   "volumeChangePct": -7.16,
-   "oiChangePct": -2.41,
-   "signalCount": 3,
-   "observations": 13
-  },
-  {
-   "market": "NEAR",
-   "price": 2.6221,
-   "change24hPct": 12.73,
-   "dayVolumeUsd": 93304075,
-   "openInterest": 42009565.4,
-   "fundingRate": 1.25e-05,
-   "signals": [
-    "open interest holding",
-    "ran up 24h",
-    "longs paying funding"
-   ],
-   "volumeChangePct": -6.28,
-   "oiChangePct": -2.82,
-   "signalCount": 3,
+   "volumeChangePct": -6.25,
+   "oiChangePct": 5.04,
+   "signalCount": 4,
    "observations": 13
   }
  ],

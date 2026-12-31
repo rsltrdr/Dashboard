@@ -5462,79 +5462,6 @@
   "positiveStreak": 1,
   "symbol": "PEPINA"
  },
- "0x968be0c1a394bf1ce239e3b40909ec0f9d4f5583": {
-  "history": [
-   {
-    "basis": "buyers24h",
-    "ts": "2026-09-26T11:28:52.485042+00:00",
-    "value": 438
-   },
-   {
-    "basis": "buyers24h",
-    "ts": "2026-09-26T12:34:25.842209+00:00",
-    "value": 387
-   },
-   {
-    "basis": "buyers24h",
-    "ts": "2026-09-26T13:28:14.295257+00:00",
-    "value": 352
-   },
-   {
-    "basis": "buyers24h",
-    "ts": "2026-09-26T14:29:39.525458+00:00",
-    "value": 358
-   },
-   {
-    "basis": "buyers24h",
-    "ts": "2026-09-26T16:30:37.415316+00:00",
-    "value": 340
-   },
-   {
-    "basis": "buyers24h",
-    "ts": "2026-09-26T17:29:28.497486+00:00",
-    "value": 337
-   },
-   {
-    "basis": "buyers24h",
-    "ts": "2026-09-26T18:33:14.816942+00:00",
-    "value": 326
-   },
-   {
-    "basis": "buyers24h",
-    "ts": "2026-09-26T19:27:39.335656+00:00",
-    "value": 328
-   },
-   {
-    "basis": "buyers24h",
-    "ts": "2026-09-27T11:29:34.561627+00:00",
-    "value": 225
-   },
-   {
-    "basis": "buyers24h",
-    "ts": "2026-09-27T12:35:35.871477+00:00",
-    "value": 229
-   },
-   {
-    "basis": "buyers24h",
-    "ts": "2026-09-27T13:29:22.900087+00:00",
-    "value": 221
-   },
-   {
-    "basis": "buyers24h",
-    "ts": "2026-09-27T14:29:18.687188+00:00",
-    "value": 196
-   }
-  ],
-  "lastSeen": "2026-09-27T14:29:18.687188+00:00",
-  "lastSnapshot": {
-   "growthPct": -11.3,
-   "mcap": 237890.007,
-   "ts": "2026-09-27T14:29:18.687188+00:00",
-   "volume": 177231.842302617
-  },
-  "positiveStreak": 0,
-  "symbol": "NYMA"
- },
  "0x982e673489b48c22488ec7fb21daf4967738bd11": {
   "history": [
    {
@@ -16472,6 +16399,24 @@
   "positiveStreak": 0,
   "symbol": "SAINDRA"
  },
+ "A5fudG1urdRBGLit2kVif6iB3f1L25uMfD4Tnphxpump": {
+  "history": [
+   {
+    "basis": "buyers24h",
+    "ts": "2026-12-31T15:24:18.123231+00:00",
+    "value": 1110
+   }
+  ],
+  "lastSeen": "2026-12-31T15:24:18.123231+00:00",
+  "lastSnapshot": {
+   "growthPct": null,
+   "mcap": 113905.112304976,
+   "ts": "2026-12-31T15:24:18.123231+00:00",
+   "volume": 252137.716785342
+  },
+  "positiveStreak": 0,
+  "symbol": "SPUNK"
+ },
  "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL": {
   "history": [
    {
@@ -17470,14 +17415,19 @@
     "basis": "buyers24h",
     "ts": "2026-12-31T06:42:43.027869+00:00",
     "value": 1408
+   },
+   {
+    "basis": "buyers24h",
+    "ts": "2026-12-31T15:24:18.123231+00:00",
+    "value": 1012
    }
   ],
-  "lastSeen": "2026-12-31T06:42:43.027869+00:00",
+  "lastSeen": "2026-12-31T15:24:18.123231+00:00",
   "lastSnapshot": {
-   "growthPct": -48.7,
-   "mcap": 185565.743983437,
-   "ts": "2026-12-31T06:42:43.027869+00:00",
-   "volume": 478957.773014311
+   "growthPct": -28.1,
+   "mcap": 180902.644273933,
+   "ts": "2026-12-31T15:24:18.123231+00:00",
+   "volume": 326258.848433253
   },
   "positiveStreak": 0,
   "symbol": "QUANT"
