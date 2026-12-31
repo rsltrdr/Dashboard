@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-31T15:24:18.123231+00:00",
- "usdToEur": 0.9448,
+ "generatedAt": "2026-12-31T21:54:57.234980+00:00",
+ "usdToEur": 0.9474,
  "usdToEurLive": true,
  "venue": "FOMO app",
  "networksScanned": [
@@ -34,78 +34,25 @@
   "maxVolumePerBuyerUsd": 2000
  },
  "counts": {
-  "discovered": 537,
-  "passedScreen": 2,
-  "shortlisted": 2,
-  "returned": 1
+  "discovered": 500,
+  "passedScreen": 0,
+  "shortlisted": 0,
+  "returned": 0
  },
  "rejectedBy": {
-  "market cap outside band": 438,
-  "liquidity too thin to exit": 31,
-  "volume implausibly high against cap": 7,
-  "outside the 6-72h window": 59
+  "market cap outside band": 404,
+  "outside the 6-72h window": 55,
+  "liquidity too thin to exit": 40,
+  "volume too low against cap": 1
  },
- "candidates": [
-  {
-   "address": "A5fudG1urdRBGLit2kVif6iB3f1L25uMfD4Tnphxpump",
-   "symbol": "SPUNK",
-   "name": "SOLPUNK",
-   "network": "solana",
-   "chain": "Solana",
-   "mcapUsd": 113905.112304976,
-   "liquidityUsd": 21990.0657,
-   "volume24hUsd": 252137.716785342,
-   "buys": 4772,
-   "sells": 3911,
-   "buyers24h": 1110,
-   "createdAt": "2026-12-30T18:20:14+00:00",
-   "ageHours": 21.09,
-   "poolAddress": "4ayj1zjv7RPgcVLDKbEs9WDy94ToXhQ3ew935ffx5Fbu",
-   "volumePerBuyerUsd": 227.15,
-   "volMcapRatio": 2.21,
-   "holderCount": null,
-   "growthPct": null,
-   "growthBasis": "buyers24h",
-   "growthStatus": "first sighting",
-   "moves": [],
-   "isMover": false,
-   "positiveStreak": 0,
-   "growthConfirmed": false,
-   "holderGrowthPct": null,
-   "holderGrowthStatus": "first sighting",
-   "coingecko": null,
-   "mcapEur": 107618,
-   "liquidityEur": 20776,
-   "volume24hEur": 238220,
-   "dexscreener": "https://dexscreener.com/solana/A5fudG1urdRBGLit2kVif6iB3f1L25uMfD4Tnphxpump"
-  }
- ],
+ "candidates": [],
  "movers": [],
  "moveThresholds": {
   "mcapPct": 25.0,
   "volumePct": 60.0,
   "growthPct": 8.0
  },
- "distribution": [
-  {
-   "market": "STRK",
-   "price": 0.07929,
-   "change24hPct": 11.08,
-   "dayVolumeUsd": 45322036,
-   "openInterest": 311182210.8,
-   "fundingRate": 1.25e-05,
-   "signals": [
-    "open interest holding",
-    "price rolling over",
-    "ran up 24h",
-    "longs paying funding"
-   ],
-   "volumeChangePct": -6.25,
-   "oiChangePct": 5.04,
-   "signalCount": 4,
-   "observations": 13
-  }
- ],
+ "distribution": [],
  "distributionScreen": {
   "venue": "Hyperliquid perps (what FOMO routes to)",
   "minDayVolumeUsd": 5000000,
@@ -127,6 +74,10 @@
   {
    "stage": "networks",
    "message": "resolved Robinhood Chain -> robinhood (Robinhood)"
+  },
+  {
+   "stage": "discover:solana:trending_pools:p1",
+   "message": "HTTP 429 for https://api.geckoterminal.com/api/v2/networks/solana/trending_pools"
   }
  ]
 }
