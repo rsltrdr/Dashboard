@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-30T23:43:27.039704+00:00",
- "usdToEur": 0.9428,
+ "generatedAt": "2026-12-31T06:42:43.027869+00:00",
+ "usdToEur": 0.9434,
  "usdToEurLive": true,
  "venue": "FOMO app",
  "networksScanned": [
@@ -34,18 +34,52 @@
   "maxVolumePerBuyerUsd": 2000
  },
  "counts": {
-  "discovered": 537,
-  "passedScreen": 1,
-  "shortlisted": 1,
-  "returned": 0
+  "discovered": 544,
+  "passedScreen": 2,
+  "shortlisted": 2,
+  "returned": 1
  },
  "rejectedBy": {
-  "market cap outside band": 445,
-  "liquidity too thin to exit": 29,
-  "volume implausibly high against cap": 11,
-  "outside the 6-72h window": 51
+  "market cap outside band": 437,
+  "liquidity too thin to exit": 31,
+  "volume implausibly high against cap": 7,
+  "outside the 6-72h window": 67
  },
- "candidates": [],
+ "candidates": [
+  {
+   "address": "8PJDG7JRrp71FBQbkTujunnZN7Df2jBdNKn6AKmNpump",
+   "symbol": "NEO",
+   "name": "Neo Bank",
+   "network": "solana",
+   "chain": "Solana",
+   "mcapUsd": 73776.2814562236,
+   "liquidityUsd": 17696.8641,
+   "volume24hUsd": 397231.259166256,
+   "buys": 8596,
+   "sells": 7777,
+   "buyers24h": 1760,
+   "createdAt": "2026-12-30T15:51:45+00:00",
+   "ageHours": 14.86,
+   "poolAddress": "Gg55SNRFrmtSUYfbMASHqwJkB33ZQeJEGqkFpFn99vuj",
+   "volumePerBuyerUsd": 225.7,
+   "volMcapRatio": 5.38,
+   "holderCount": null,
+   "growthPct": null,
+   "growthBasis": "buyers24h",
+   "growthStatus": "first sighting",
+   "moves": [],
+   "isMover": false,
+   "positiveStreak": 0,
+   "growthConfirmed": false,
+   "holderGrowthPct": null,
+   "holderGrowthStatus": "first sighting",
+   "coingecko": null,
+   "mcapEur": 69604,
+   "liquidityEur": 16696,
+   "volume24hEur": 374766,
+   "dexscreener": "https://dexscreener.com/solana/8PJDG7JRrp71FBQbkTujunnZN7Df2jBdNKn6AKmNpump"
+  }
+ ],
  "movers": [],
  "moveThresholds": {
   "mcapPct": 25.0,
@@ -54,87 +88,36 @@
  },
  "distribution": [
   {
-   "market": "STRK",
-   "price": 0.0733,
-   "change24hPct": 25.02,
-   "dayVolumeUsd": 36875506,
-   "openInterest": 338283611.8,
+   "market": "LIT",
+   "price": 2.5216,
+   "change24hPct": 15.07,
+   "dayVolumeUsd": 29024478,
+   "openInterest": 26638870.0,
    "fundingRate": 1.25e-05,
    "signals": [
     "open interest holding",
     "ran up 24h",
     "longs paying funding"
    ],
-   "volumeChangePct": 14.49,
-   "oiChangePct": 0.57,
-   "signalCount": 3,
-   "observations": 13
-  },
-  {
-   "market": "BANANA",
-   "price": 4.0519,
-   "change24hPct": 20.77,
-   "dayVolumeUsd": 12246364,
-   "openInterest": 306829.2,
-   "fundingRate": -0.0003636849,
-   "signals": [
-    "open interest holding",
-    "price rolling over",
-    "ran up 24h"
-   ],
-   "volumeChangePct": 0.81,
-   "oiChangePct": 3.18,
-   "signalCount": 3,
-   "observations": 3
-  },
-  {
-   "market": "ZEC",
-   "price": 977.33,
-   "change24hPct": 12.95,
-   "dayVolumeUsd": 530566608,
-   "openInterest": 394847.84,
-   "fundingRate": 1.25e-05,
-   "signals": [
-    "open interest holding",
-    "ran up 24h",
-    "longs paying funding"
-   ],
-   "volumeChangePct": 7.53,
-   "oiChangePct": -0.29,
+   "volumeChangePct": -7.16,
+   "oiChangePct": -2.41,
    "signalCount": 3,
    "observations": 13
   },
   {
    "market": "NEAR",
-   "price": 2.56782,
-   "change24hPct": 12.52,
-   "dayVolumeUsd": 99561352,
-   "openInterest": 43228225.4,
+   "price": 2.6221,
+   "change24hPct": 12.73,
+   "dayVolumeUsd": 93304075,
+   "openInterest": 42009565.4,
    "fundingRate": 1.25e-05,
    "signals": [
     "open interest holding",
     "ran up 24h",
     "longs paying funding"
    ],
-   "volumeChangePct": 24.16,
-   "oiChangePct": 10.63,
-   "signalCount": 3,
-   "observations": 13
-  },
-  {
-   "market": "ENA",
-   "price": 0.12915,
-   "change24hPct": 10.58,
-   "dayVolumeUsd": 8677355,
-   "openInterest": 345574308.0,
-   "fundingRate": 1.25e-05,
-   "signals": [
-    "open interest holding",
-    "ran up 24h",
-    "longs paying funding"
-   ],
-   "volumeChangePct": -0.93,
-   "oiChangePct": 3.84,
+   "volumeChangePct": -6.28,
+   "oiChangePct": -2.82,
    "signalCount": 3,
    "observations": 13
   }
