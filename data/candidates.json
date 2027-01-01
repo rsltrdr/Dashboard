@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T21:54:57.234980+00:00",
+ "generatedAt": "2027-01-01T02:49:20.960852+00:00",
  "usdToEur": 0.9474,
  "usdToEurLive": true,
  "venue": "FOMO app",
@@ -34,16 +34,16 @@
   "maxVolumePerBuyerUsd": 2000
  },
  "counts": {
-  "discovered": 500,
+  "discovered": 553,
   "passedScreen": 0,
   "shortlisted": 0,
   "returned": 0
  },
  "rejectedBy": {
-  "market cap outside band": 404,
-  "outside the 6-72h window": 55,
-  "liquidity too thin to exit": 40,
-  "volume too low against cap": 1
+  "market cap outside band": 449,
+  "liquidity too thin to exit": 31,
+  "volume implausibly high against cap": 6,
+  "outside the 6-72h window": 67
  },
  "candidates": [],
  "movers": [],
@@ -74,10 +74,6 @@
   {
    "stage": "networks",
    "message": "resolved Robinhood Chain -> robinhood (Robinhood)"
-  },
-  {
-   "stage": "discover:solana:trending_pools:p1",
-   "message": "HTTP 429 for https://api.geckoterminal.com/api/v2/networks/solana/trending_pools"
   }
  ]
 }
