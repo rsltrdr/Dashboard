@@ -1166,6 +1166,24 @@
   "positiveStreak": 2,
   "symbol": "GIRAFF"
  },
+ "0x211e89b908c1bbf46f1d340f5361a78900999797": {
+  "history": [
+   {
+    "basis": "buyers24h",
+    "ts": "2027-01-02T07:49:13.922828+00:00",
+    "value": 228
+   }
+  ],
+  "lastSeen": "2027-01-02T07:49:13.922828+00:00",
+  "lastSnapshot": {
+   "growthPct": null,
+   "mcap": 63049.84607,
+   "ts": "2027-01-02T07:49:13.922828+00:00",
+   "volume": 195514.448604449
+  },
+  "positiveStreak": 0,
+  "symbol": "NEMOTRON"
+ },
  "0x21551503bcbeafa2abea7831de8598eafbed9a79": {
   "history": [
    {
@@ -14957,14 +14975,19 @@
     "basis": "buyers24h",
     "ts": "2027-01-02T00:47:10.119440+00:00",
     "value": 311
+   },
+   {
+    "basis": "buyers24h",
+    "ts": "2027-01-02T07:49:13.922828+00:00",
+    "value": 271
    }
   ],
-  "lastSeen": "2027-01-02T00:47:10.119440+00:00",
+  "lastSeen": "2027-01-02T07:49:13.922828+00:00",
   "lastSnapshot": {
-   "growthPct": -12.1,
-   "mcap": 47884.3176153409,
-   "ts": "2027-01-02T00:47:10.119440+00:00",
-   "volume": 69878.4939200849
+   "growthPct": -12.9,
+   "mcap": 66340.4101073171,
+   "ts": "2027-01-02T07:49:13.922828+00:00",
+   "volume": 64779.8622259073
   },
   "positiveStreak": 0,
   "symbol": "SATP"
@@ -19064,16 +19087,21 @@
     "basis": "buyers24h",
     "ts": "2027-01-02T00:47:10.119440+00:00",
     "value": 1908
+   },
+   {
+    "basis": "buyers24h",
+    "ts": "2027-01-02T07:49:13.922828+00:00",
+    "value": 3535
    }
   ],
-  "lastSeen": "2027-01-02T00:47:10.119440+00:00",
+  "lastSeen": "2027-01-02T07:49:13.922828+00:00",
   "lastSnapshot": {
-   "growthPct": null,
-   "mcap": 174718.554288263,
-   "ts": "2027-01-02T00:47:10.119440+00:00",
-   "volume": 436760.496498954
+   "growthPct": 85.3,
+   "mcap": 199001.749221236,
+   "ts": "2027-01-02T07:49:13.922828+00:00",
+   "volume": 580561.392115586
   },
-  "positiveStreak": 0,
+  "positiveStreak": 1,
   "symbol": "SX3"
  },
  "E4vwseNWpkBxzNxyv3msVLCzYHU5SXrj1QWXEycypump": {
@@ -21653,49 +21681,6 @@
   },
   "positiveStreak": 0,
   "symbol": "CALYPSO"
- },
- "HUv6tJ6MpNfCJUdRW47M5ZQfG8e3MsayLDZAXYZA2sxG": {
-  "history": [
-   {
-    "basis": "buyers24h",
-    "ts": "2026-09-27T15:29:52.330739+00:00",
-    "value": 1134
-   },
-   {
-    "basis": "buyers24h",
-    "ts": "2026-09-27T17:29:01.229573+00:00",
-    "value": 805
-   },
-   {
-    "basis": "buyers24h",
-    "ts": "2026-09-27T18:33:32.727119+00:00",
-    "value": 730
-   },
-   {
-    "basis": "buyers24h",
-    "ts": "2026-09-27T19:28:02.582283+00:00",
-    "value": 697
-   },
-   {
-    "basis": "buyers24h",
-    "ts": "2026-09-27T20:29:46.155738+00:00",
-    "value": 685
-   },
-   {
-    "basis": "buyers24h",
-    "ts": "2026-09-27T21:29:30.129236+00:00",
-    "value": 650
-   }
-  ],
-  "lastSeen": "2026-09-27T21:29:30.129236+00:00",
-  "lastSnapshot": {
-   "growthPct": -5.1,
-   "mcap": 76990.21537,
-   "ts": "2026-09-27T21:29:30.129236+00:00",
-   "volume": 212160.839192267
-  },
-  "positiveStreak": 0,
-  "symbol": "DELREY"
  },
  "HW2Sz6nNonYCfD59Ng5AeV1xtuU43xu7oktb2PPfpump": {
   "history": [
